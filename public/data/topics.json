@@ -1,12 +1,36 @@
 {
-  "updated_at": "2026-12-02T11:40:10.429091+00:00",
+  "updated_at": "2026-12-03T15:43:19.343063+00:00",
   "items": [
     {
+      "ticker": "NET",
+      "title": "Bitcoin is crashing, cybersecurity stocks are soaring, Jensen Huang is under fire — and Wall Street is getting spooked by a chilling warning",
+      "link": "https://finance.yahoo.com/markets/article/bitcoin-is-crashing-cybersecurity-stocks-are-soaring-jensen-huang-is-under-fire--and-wall-street-is-getting-spooked-by-a-chilling-warning-153409931.html",
+      "publisher": "Yahoo Finance",
+      "time": 1796312049,
+      "title_ja": null,
+      "summary_ja": null,
+      "tags": [
+        "ai"
+      ]
+    },
+    {
       "ticker": "MSFT",
-      "title": "Microsoft executive delivers a $500 million warning",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/microsoft-executive-delivers-500-million-112655922.html",
+      "title": "If I Had $9,000 to Invest Today, These Are the 3 Stocks I’d Consider",
+      "link": "https://247wallst.com/investing/2026/12/03/if-i-had-9000-to-invest-today-these-are-the-3-stocks-id-consider/",
+      "publisher": "24/7 Wall St.",
+      "time": 1796312003,
+      "title_ja": null,
+      "summary_ja": null,
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "ticker": "SNOW",
+      "title": "Snowflake Earnings Countdown Begins: Wall Street Has Big Expectations",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/snowflake-earnings-countdown-begins-wall-153049367.html",
       "publisher": "GuruFocus.com",
-      "time": 1796210815,
+      "time": 1796311849,
       "title_ja": null,
       "summary_ja": null,
       "tags": [
@@ -14,123 +38,11 @@
       ]
     },
     {
-      "ticker": "MDB",
-      "title": "MongoDB Shares Fall 11.3% Despite Third-Quarter Revenue and Earnings Exceeding Expectations",
-      "link": "https://investorshub.advfn.com/market-news/article/41073/mongodb-shares-fall-11-3-despite-third-quarter-revenue-and-earnings-exceeding-expectations",
-      "publisher": "InvestorsHub",
-      "time": 1796210776,
-      "title_ja": null,
-      "summary_ja": null,
-      "tags": [
-        "ai"
-      ]
-    },
-    {
-      "ticker": "AMZN",
-      "title": "Prediction: This Move in 2027 Will Represent Amazon’s Next Big Thing",
-      "link": "https://www.fool.com/investing/2026/12/02/prediction-this-move-in-2027-will-represent-amazon-s-next-big-thing/",
-      "publisher": "Motley Fool",
-      "time": 1796210702,
-      "title_ja": null,
-      "summary_ja": null,
-      "tags": [
-        "ai"
-      ]
-    },
-    {
-      "ticker": "MRVL",
-      "title": "Marvell CEO delivers a massive $22 billion AI forecast",
-      "link": "https://finance.yahoo.com/technology/ai/articles/marvell-ceo-delivers-massive-22-112424949.html",
+      "ticker": "ORCL",
+      "title": "Oracle Stocks Slide 2.5% as Ellison's Pledged Shares Climb to 413 Million",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/oracle-stocks-slide-2-5-152944187.html",
       "publisher": "GuruFocus.com",
-      "time": 1796210664,
-      "title_ja": null,
-      "summary_ja": null,
-      "tags": [
-        "semiconductor",
-        "ai"
-      ]
-    },
-    {
-      "ticker": "AMD",
-      "title": "AMD makes a major move in its battle with Nvidia",
-      "link": "https://finance.yahoo.com/technology/ai/articles/amd-makes-major-move-battle-112314459.html",
-      "publisher": "GuruFocus.com",
-      "time": 1796210594,
-      "title_ja": null,
-      "summary_ja": null,
-      "tags": [
-        "semiconductor",
-        "ai"
-      ]
-    },
-    {
-      "ticker": "MRVL",
-      "title": "Dow Jones Futures Rise, Techs Fall As Lawmakers Rip Nvidia CEO Jensen Huang; Warren Buffett Dies At 96",
-      "link": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-nvidia-bloom-energy-lead-ai-rebound-okta/?src=A00220&yptr=yahoo",
-      "publisher": "Investor's Business Daily",
-      "time": 1796210537,
-      "title_ja": null,
-      "summary_ja": null,
-      "tags": [
-        "semiconductor",
-        "ai"
-      ]
-    },
-    {
-      "ticker": "CRM",
-      "title": "Huang Capitol Hill Show Triggers Tech Slump Pre-Bell; Asia Mixed, Europe Up",
-      "link": "https://finance.yahoo.com/technology/articles/huang-capitol-hill-show-triggers-111937247.html",
-      "publisher": "MT Newswires",
-      "time": 1796210377,
-      "title_ja": null,
-      "summary_ja": null,
-      "tags": [
-        "ai"
-      ]
-    },
-    {
-      "ticker": "AMZN",
-      "title": "Amazon Commits Up to $100 Million to AI-Powered Discovery Labs Research Initiative",
-      "link": "https://investorshub.advfn.com/market-news/article/41065/amazon-commits-up-to-100-million-to-ai-powered-discovery-labs-research-initiative",
-      "publisher": "InvestorsHub",
-      "time": 1796210270,
-      "title_ja": null,
-      "summary_ja": null,
-      "tags": [
-        "ai"
-      ]
-    },
-    {
-      "ticker": "AVGO",
-      "title": "OpenAI Reportedly in Talks to Deploy 300 MW of Custom AI Chips at SB Energy’s Texas Data Centre",
-      "link": "https://investorshub.advfn.com/market-news/article/41061/openai-reportedly-in-talks-to-deploy-300-mw-of-custom-ai-chips-at-sb-energys-texas-data-centre",
-      "publisher": "InvestorsHub",
-      "time": 1796210060,
-      "title_ja": null,
-      "summary_ja": null,
-      "tags": [
-        "semiconductor",
-        "ai"
-      ]
-    },
-    {
-      "ticker": "RKLB",
-      "title": "Rocket Lab (RKLB) Could Be 36% Undervalued As Valuation Views Split",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/rocket-lab-rklb-could-36-111148545.html",
-      "publisher": "Simply Wall St.",
-      "time": 1796209908,
-      "title_ja": null,
-      "summary_ja": null,
-      "tags": [
-        "physical_ai"
-      ]
-    },
-    {
-      "ticker": "GOOGL",
-      "title": "Apple Wins Appeal Against $502 Million Patent Fee in Optis Dispute",
-      "link": "https://finance.yahoo.com/technology/articles/apple-wins-appeal-against-502-110336843.html",
-      "publisher": "MT Newswires",
-      "time": 1796209416,
+      "time": 1796311784,
       "title_ja": null,
       "summary_ja": null,
       "tags": [
@@ -139,10 +51,10 @@
     },
     {
       "ticker": "NVDA",
-      "title": "'The game of espionage has changed': How Silicon Valley is increasingly targeted by foreign intelligence",
-      "link": "https://finance.yahoo.com/markets/article/the-game-of-espionage-has-changed-how-silicon-valley-is-increasingly-targeted-by-foreign-intelligence-110000697.html",
-      "publisher": "Yahoo Finance",
-      "time": 1796209200,
+      "title": "Nvidia CEO Jensen Huang tells Senate: 'America's national security comes first'",
+      "link": "https://finance.yahoo.com/video/nvidia-ceo-jensen-huang-tells-senate-americas-national-security-comes-first-152850409.html",
+      "publisher": "Yahoo Finance Video",
+      "time": 1796311730,
       "title_ja": null,
       "summary_ja": null,
       "tags": [
@@ -152,11 +64,11 @@
       ]
     },
     {
-      "ticker": "GOOGL",
-      "title": "The Equinix CEO checks 282 data centers before checking her email",
-      "link": "https://finance.yahoo.com/video/equinix-ceo-checks-282-data-110000304.html",
-      "publisher": "Yahoo Finance Video",
-      "time": 1796209200,
+      "ticker": "MSFT",
+      "title": "Snowflake Stock Pops After Hours as Growth Speeds Up for a 4th Straight Quarter",
+      "link": "https://247wallst.com/investing/2026/12/03/snowflake-stock-pops-after-hours-as-growth-speeds-up-for-a-4th-straight-quarter/",
+      "publisher": "24/7 Wall St.",
+      "time": 1796311699,
       "title_ja": null,
       "summary_ja": null,
       "tags": [
@@ -164,97 +76,23 @@
       ]
     },
     {
-      "ticker": "META",
-      "title": "MongoDB Delivers a Beat and Raise—and the Stock Gets Punished Anyway",
-      "link": "https://www.barrons.com/articles/mongodb-earnings-stock-price-f0514c21?siteid=yhoof2&yptr=yahoo",
-      "publisher": "Barrons.com",
-      "time": 1796208060,
-      "title_ja": null,
-      "summary_ja": null,
-      "tags": [
-        "ai"
-      ]
-    },
-    {
-      "ticker": "MRVL",
-      "title": "Stocks to Watch: Nvidia, Marvell Technology, Airbus",
-      "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-02-2026/card/stocks-to-watch-nvidia-marvell-technology-airbus-fYzTWjnQVtiNXgpwiM6Q?siteid=yhoof2&yptr=yahoo",
-      "publisher": "The Wall Street Journal",
-      "time": 1796207360,
-      "title_ja": null,
-      "summary_ja": null,
-      "tags": [
-        "semiconductor",
-        "ai"
-      ]
-    },
-    {
-      "ticker": "GOOGL",
-      "title": "Nvidia, Alphabet, Oracle, and Meta Platforms Are Rattling Wall Street With This $20 Billion Warning",
-      "link": "https://www.fool.com/investing/2026/12/02/nvidia-alphabet-oracle-and-meta-platforms-rattle-wall-street-with-20-billion-warning/",
-      "publisher": "Motley Fool",
-      "time": 1796207162,
-      "title_ja": null,
-      "summary_ja": null,
-      "tags": [
-        "ai"
-      ]
-    },
-    {
-      "ticker": "GOOGL",
-      "title": "Apple wins appeal against $502 million lump sum in UK patent dispute with Optis",
-      "link": "https://finance.yahoo.com/technology/articles/apple-wins-appeal-against-502-100947688.html",
-      "publisher": "Reuters",
-      "time": 1796206391,
-      "title_ja": null,
-      "summary_ja": null,
-      "tags": [
-        "ai"
-      ]
-    },
-    {
-      "ticker": "META",
-      "title": "Market Chatter: India Gives WhatsApp Deadline to Comply With SIM-Binding Rules",
-      "link": "https://finance.yahoo.com/technology/articles/market-chatter-india-gives-whatsapp-100531047.html",
-      "publisher": "MT Newswires",
-      "time": 1796205931,
-      "title_ja": null,
-      "summary_ja": null,
-      "tags": [
-        "ai"
-      ]
-    },
-    {
-      "ticker": "QCOM",
-      "title": "14 Big Funds Bought Stryker Last Quarter, While 8 Sold. Who’s Right?",
-      "link": "https://www.tikr.com/blog/14-big-funds-bought-stryker-last-quarter-while-8-sold-whos-right?ref=yahoofinance&tlnk=yf-261202-cr8mpc52",
+      "ticker": "NET",
+      "title": "Strategy Sinks 14% as Bitcoin Plunges on Quantum Encryption Warning: Cloudflare CEO Says “No Longer a Drill”",
+      "link": "https://www.tikr.com/blog/strategy-sinks-14-as-bitcoin-plunges-on-quantum-encryption-warning-cloudflare-ceo-says-no-longer-a-drill?ref=yahoofinance&tlnk=yf-261203-33gqpr6v",
       "publisher": "TIKR",
-      "time": 1796205871,
+      "time": 1796311494,
       "title_ja": null,
       "summary_ja": null,
       "tags": [
-        "semiconductor"
-      ]
-    },
-    {
-      "ticker": "AMD",
-      "title": "Stock Futures Turn Mixed As AI Stocks Retreat — MU, MRVL, NVDA, AMD In Focus",
-      "link": "https://stocktwits.com/news-articles/markets/equity/stock-futures-turn-mixed-as-ai-stocks-retreat-mu-mrvl-nvda-amd-in-focus/cN5TWXmR9p3",
-      "publisher": "Stocktwits",
-      "time": 1796205671,
-      "title_ja": null,
-      "summary_ja": null,
-      "tags": [
-        "semiconductor",
         "ai"
       ]
     },
     {
       "ticker": "CRM",
-      "title": "Salesforce Stock Needs Help. A Strong Earnings Report Would Be a Start.",
-      "link": "https://www.barrons.com/articles/salesforce-earnings-stock-price-71e52a28?siteid=yhoof2&yptr=yahoo",
-      "publisher": "Barrons.com",
-      "time": 1796205600,
+      "title": "Stock Market Today: Dow Falls As Bitcoin Dives, Cybersecurity Stocks Jump; Huang Faces Senate (Live Coverage)",
+      "link": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-bitcoin-dives-cybersecurity-nvidia-jensen-huang-senate-hearing/?src=A00220&yptr=yahoo",
+      "publisher": "Investor's Business Daily",
+      "time": 1796311477,
       "title_ja": null,
       "summary_ja": null,
       "tags": [
@@ -262,24 +100,47 @@
       ]
     },
     {
-      "ticker": "AVGO",
-      "title": "Cathie Wood, George Soros and Another Famous Investor Own Broadcom. Here’s Who Bought and Sold Recently",
-      "link": "https://www.tikr.com/blog/cathie-wood-george-soros-and-another-famous-investor-own-broadcom-heres-who-bought-and-sold-recently?ref=yahoofinance&tlnk=yf-261202-c8j4f976",
+      "ticker": "NET",
+      "title": "Anthropic Soars 6% on NSA Encryption Warning as Cloudflare CEO Says “Do Not Ignore This”",
+      "link": "https://www.tikr.com/blog/anthropic-soars-6-on-nsa-encryption-warning-as-cloudflare-ceo-says-do-not-ignore-this?ref=yahoofinance&tlnk=yf-261203-c9hmmcrc",
       "publisher": "TIKR",
-      "time": 1796204735,
+      "time": 1796311457,
       "title_ja": null,
       "summary_ja": null,
       "tags": [
-        "semiconductor",
         "ai"
       ]
     },
     {
-      "ticker": "AVGO",
-      "title": "Broadcom Stock Just Fell 4 Months in a Row for Only the 4th Time Since 2009. History Says What Came Next.",
-      "link": "https://www.fool.com/investing/2026/12/02/broadcom-stock-just-fell-4-months-in-a-row-for-only-the-4th-time-since-2009-history-says-what-came-next/",
-      "publisher": "Motley Fool",
-      "time": 1796204581,
+      "ticker": "MSFT",
+      "title": "Apple, Google, Microsoft Urge Encryption Overhaul Over AI Threat",
+      "link": "https://www.benzinga.com/markets/prediction-markets/26/12/63833337/big-tech-ai-encryption-threat?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral",
+      "publisher": "Benzinga Prediction Markets",
+      "time": 1796311168,
+      "title_ja": null,
+      "summary_ja": null,
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "ticker": "META",
+      "title": "Meta faces a potential $12 billion regulatory headache",
+      "link": "https://finance.yahoo.com/technology/articles/meta-faces-potential-12-billion-151905188.html",
+      "publisher": "GuruFocus.com",
+      "time": 1796311145,
+      "title_ja": null,
+      "summary_ja": null,
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "ticker": "MU",
+      "title": "Sandisk Soars 9% as Goldman Sachs Favors It Over Newly Upgraded Micron",
+      "link": "https://www.tikr.com/blog/sandisk-soars-9-as-goldman-sachs-favors-it-over-newly-upgraded-micron?ref=yahoofinance&tlnk=yf-261203-7337853r",
+      "publisher": "TIKR",
+      "time": 1796311097,
       "title_ja": null,
       "summary_ja": null,
       "tags": [
@@ -289,10 +150,10 @@
     },
     {
       "ticker": "AMZN",
-      "title": "Coupang (CPNG) vs. AMZN and MELI: Is the Market Undervaluing a Scaled E-Commerce Platform After Its Data Breach?",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/coupang-cpng-vs-amzn-meli-093840472.html",
-      "publisher": "Insider Monkey",
-      "time": 1796204320,
+      "title": "Bitcoin Slides and Cybersecurity Stocks Jump on Encryption Warning",
+      "link": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-slides-cybersecurity-stocks-jump-151754641.html",
+      "publisher": "GuruFocus.com",
+      "time": 1796311074,
       "title_ja": null,
       "summary_ja": null,
       "tags": [
@@ -300,185 +161,23 @@
       ]
     },
     {
-      "ticker": "META",
-      "title": "Reddit (RDDT) vs. META and PINS: Can Reddit Turn Its Loyal User Base Into a Sustainable Growth Engine?",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/reddit-rddt-vs-meta-pins-093721159.html",
-      "publisher": "Insider Monkey",
-      "time": 1796204241,
+      "ticker": "GOOGL",
+      "title": "Your Cubicle Pays Rent to These Landlords: $90,000 Across These 3 Office REITs Pays More Than $4,300 a Year",
+      "link": "https://247wallst.com/investing/2026/12/03/your-cubicle-pays-rent-to-these-landlords-90000-across-these-3-office-reits-pays-more-than-4300-a-year/",
+      "publisher": "24/7 Wall St.",
+      "time": 1796311013,
       "title_ja": null,
       "summary_ja": null,
       "tags": [
         "ai"
-      ]
-    },
-    {
-      "ticker": "MU",
-      "title": "Should You Buy Micron Technology Stock Before Dec. 17? The Answer Is Complicated.",
-      "link": "https://www.fool.com/investing/2026/12/02/should-buy-micron-technology-stock-before-dec-17-answer-complicated/",
-      "publisher": "Motley Fool",
-      "time": 1796204162,
-      "title_ja": null,
-      "summary_ja": null,
-      "tags": [
-        "semiconductor",
-        "ai"
-      ]
-    },
-    {
-      "ticker": "ASML",
-      "title": "ASML (ASML) vs. AMAT and LRCX: Can the EUV Monopoly Keep Compounding Through the AI Chip Boom?",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/asml-asml-vs-amat-lrcx-093507725.html",
-      "publisher": "Insider Monkey",
-      "time": 1796204107,
-      "title_ja": null,
-      "summary_ja": null,
-      "tags": [
-        "semiconductor"
-      ]
-    },
-    {
-      "ticker": "ASML",
-      "title": "European Chip Stocks Mixed After Jensen Huang’s Capitol Hill Appearance",
-      "link": "https://www.wsj.com/finance/stocks/bearish-bets-could-fuel-hang-seng-kospi-rally-b5748b06?siteid=yhoof2&yptr=yahoo",
-      "publisher": "The Wall Street Journal",
-      "time": 1796203620,
-      "title_ja": null,
-      "summary_ja": null,
-      "tags": [
-        "semiconductor"
-      ]
-    },
-    {
-      "ticker": "PLTR",
-      "title": "Cathie Wood Just Sold $8 Million of Palantir Across 2 ARK Funds",
-      "link": "https://www.tikr.com/blog/cathie-wood-just-sold-8-million-of-palantir-across-2-ark-funds?ref=yahoofinance&tlnk=yf-261202-5828m575",
-      "publisher": "TIKR",
-      "time": 1796202936,
-      "title_ja": null,
-      "summary_ja": null,
-      "tags": [
-        "ai"
-      ]
-    },
-    {
-      "ticker": "CRDO",
-      "title": "TD Cowen Cut Its Credo (CRDO) Target by $125. Here’s How It Still Sees 50% Upside",
-      "link": "https://www.tikr.com/blog/td-cowen-cut-its-credo-crdo-target-by-125-heres-how-it-still-sees-50-upside?ref=yahoofinance&tlnk=yf-261202-vxx4c2rw",
-      "publisher": "TIKR",
-      "time": 1796202568,
-      "title_ja": null,
-      "summary_ja": null,
-      "tags": [
-        "semiconductor",
-        "ai"
-      ]
-    },
-    {
-      "ticker": "MSFT",
-      "title": "Is TD SYNNEX (SNX) Undervalued After Its Microsoft AI Push?",
-      "link": "https://finance.yahoo.com/technology/ai/articles/td-synnex-snx-undervalued-microsoft-090803853.html",
-      "publisher": "Simply Wall St.",
-      "time": 1796202483,
-      "title_ja": null,
-      "summary_ja": null,
-      "tags": [
-        "ai"
-      ]
-    },
-    {
-      "ticker": "MU",
-      "title": "Micron CEO: Memory Supply Shortage to Last Into 2028",
-      "link": "https://www.fool.com/investing/2026/12/02/micron-ceo-memory-supply-shortage-to-last-into-2028/",
-      "publisher": "Motley Fool",
-      "time": 1796201221,
-      "title_ja": null,
-      "summary_ja": null,
-      "tags": [
-        "semiconductor",
-        "ai"
-      ]
-    },
-    {
-      "ticker": "AMD",
-      "title": "Nvidia’s Colette Kress Says CPU Demand Is “Far Outstripping Supply.” Good News for Intel and AMD",
-      "link": "https://www.tikr.com/blog/nvidias-colette-kress-says-cpu-demand-is-far-outstripping-supply-good-news-for-intel-and-amd?ref=yahoofinance&tlnk=yf-261202-9jm5rvqr",
-      "publisher": "TIKR",
-      "time": 1796200642,
-      "title_ja": null,
-      "summary_ja": null,
-      "tags": [
-        "semiconductor",
-        "ai"
-      ]
-    },
-    {
-      "ticker": "LRCX",
-      "title": "The Zacks Analyst Blog Highlights Chevron, Lam Research, BlackRock and Utah Medical",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-chevron-082100664.html",
-      "publisher": "Zacks",
-      "time": 1796199660,
-      "title_ja": null,
-      "summary_ja": null,
-      "tags": [
-        "semiconductor"
-      ]
-    },
-    {
-      "ticker": "PLTR",
-      "title": "Billionaire Peter Thiel Recently Dumped Most of His Utility Stocks and Loaded 35% of His Fund Into an Exchange-Traded Fund Betting Big on Artificial Intelligence (AI) Infrastructure",
-      "link": "https://www.fool.com/investing/2026/12/02/billionaire-peter-thiel-recently-dumped-most-of-his-utility-stocks-and-loaded-35-of-his-fund-into-an-exchange-traded-fund-betting-big-on-artificial-intelligence-ai-infrastructure/",
-      "publisher": "Motley Fool",
-      "time": 1796198701,
-      "title_ja": null,
-      "summary_ja": null,
-      "tags": [
-        "ai"
-      ]
-    },
-    {
-      "ticker": "AMD",
-      "title": "NVDA, AMD, MU, SMCI Slide Overnight: Retail Weighs DOJ’s Move To Subpoena Nvidia In China Chip-Smuggling Probes",
-      "link": "https://stocktwits.com/news-articles/markets/equity/nvda-amd-mu-smci-retail-doj-subpoena-nvidia-china-chip-smuggling-probes/cN5T9y4R9Y6",
-      "publisher": "Stocktwits",
-      "time": 1796198051,
-      "title_ja": null,
-      "summary_ja": null,
-      "tags": [
-        "semiconductor",
-        "ai"
-      ]
-    },
-    {
-      "ticker": "ARM",
-      "title": "Arm Holdings (ARM) Extends Strong Growth, Is The Upside Already Priced In?",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/arm-holdings-arm-extends-strong-071437282.html",
-      "publisher": "Simply Wall St.",
-      "time": 1796195677,
-      "title_ja": null,
-      "summary_ja": null,
-      "tags": [
-        "semiconductor",
-        "ai"
-      ]
-    },
-    {
-      "ticker": "AVAV",
-      "title": "Lockheed Martin Targets $500 Billion Backlog as Missile Production Ramps Up",
-      "link": "https://www.marketbeat.com/instant-alerts/event-lockheed-martin-targets-500-billion-backlog-as-missile-production-ramps-up-2026-12-02/?utm_source=yahoofinance&utm_medium=yahoofinance",
-      "publisher": "MarketBeat",
-      "time": 1796195537,
-      "title_ja": null,
-      "summary_ja": null,
-      "tags": [
-        "physical_ai"
       ]
     },
     {
       "ticker": "TSLA",
-      "title": "Tesla and SpaceX Are Reportedly in Merger Talks. Here's Which Stock I'd Rather Own Ahead of a Deal.",
-      "link": "https://www.fool.com/investing/2026/12/02/tesla-and-spacex-are-reportedly-in-merger-talks-here-s-which-stock-i-d-rather-own-ahead-of-a-deal/",
-      "publisher": "Motley Fool",
-      "time": 1796195222,
+      "title": "Tesla reportedly suffers a setback in its ambitious AI plans",
+      "link": "https://finance.yahoo.com/technology/ai/articles/tesla-reportedly-suffers-setback-ambitious-151618183.html",
+      "publisher": "GuruFocus.com",
+      "time": 1796310978,
       "title_ja": null,
       "summary_ja": null,
       "tags": [
@@ -488,10 +187,10 @@
     },
     {
       "ticker": "TSM",
-      "title": "Zacks Investment Ideas feature highlights: Advanced Energy, Nvidia and Taiwan Semi",
-      "link": "https://finance.yahoo.com/technology/ai/articles/zacks-investment-ideas-feature-highlights-064200511.html",
-      "publisher": "Zacks",
-      "time": 1796193720,
+      "title": "UBS Sees Full US-China Tech Decoupling As Unlikely Amid Nvidia AI Chip Scrutiny, Favors Select Tech Leaders",
+      "link": "https://stocktwits.com/news-articles/markets/equity/ubs-sees-full-us-china-tech-decoupling-as-unlikely-amid-nvidia-ai-chip-scrutiny-favors-select-tech-leaders/cN55twsR9AI",
+      "publisher": "Stocktwits",
+      "time": 1796310920,
       "title_ja": null,
       "summary_ja": null,
       "tags": [
@@ -499,11 +198,47 @@
       ]
     },
     {
-      "ticker": "ARM",
-      "title": "Arm Holdings (ARM) Takes A Stake In AI CPU Startup",
-      "link": "https://finance.yahoo.com/technology/ai/articles/arm-holdings-arm-takes-stake-061230252.html",
-      "publisher": "Simply Wall St.",
-      "time": 1796191950,
+      "ticker": "NOW",
+      "title": "Figma vs. ServiceNow: Which Tech Stock Is a Better Buy for 2027?",
+      "link": "https://www.fool.com/coverage/better-buy/2026/12/03/figma-vs-servicenow-which-tech-stock-is-a-better-buy-for-2027/",
+      "publisher": "Motley Fool",
+      "time": 1796310901,
+      "title_ja": null,
+      "summary_ja": null,
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "ticker": "SNOW",
+      "title": "SNOW Stock Gets ‘Outstanding’ Verdict From Mizuho After Q3, Citi Says AI ‘Flywheel Is Expanding’",
+      "link": "https://stocktwits.com/news-articles/markets/equity/snow-stock-gets-outstanding-verdict-from-mizuho-after-q3-citi-says-ai-flywheel-is-expanding/cN55tvOR9A4",
+      "publisher": "Stocktwits",
+      "time": 1796310869,
+      "title_ja": null,
+      "summary_ja": null,
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "ticker": "CRM",
+      "title": "While Salesforce plummets, Snowflake is 'clearly benefiting' from AI: Q3 earnings",
+      "link": "https://finance.yahoo.com/video/while-salesforce-plummets-snowflake-is-clearly-benefiting-from-ai-q3-earnings-151106888.html",
+      "publisher": "Yahoo Finance Video",
+      "time": 1796310666,
+      "title_ja": null,
+      "summary_ja": null,
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "ticker": "AVGO",
+      "title": "Cathie Wood delivers a stark prediction for Nvidia stock",
+      "link": "https://finance.yahoo.com/technology/ai/articles/cathie-wood-delivers-stark-prediction-150938091.html",
+      "publisher": "GuruFocus.com",
+      "time": 1796310578,
       "title_ja": null,
       "summary_ja": null,
       "tags": [
@@ -512,11 +247,1052 @@
       ]
     },
     {
+      "ticker": "DDOG",
+      "title": "Piper Sandler Names Top Security & Infrastructure Software Picks",
+      "link": "https://finance.yahoo.com/technology/ai/articles/piper-sandler-names-top-security-150909175.html",
+      "publisher": "Investing.com",
+      "time": 1796310549,
+      "title_ja": null,
+      "summary_ja": null,
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "ticker": "AVGO",
+      "title": "Two Reasons To Stay Away From Broadcom Stock Now",
+      "link": "https://www.trefis.com/stock/avgo/articles/630893/two-reasons-to-stay-away-from-broadcom-stock-now/2026-12-03",
+      "publisher": "Trefis",
+      "time": 1796310513,
+      "title_ja": null,
+      "summary_ja": null,
+      "tags": [
+        "semiconductor",
+        "ai"
+      ]
+    },
+    {
+      "ticker": "SNOW",
+      "title": "Databricks’ Valuation Could Jump 22% in 4 Months",
+      "link": "https://247wallst.com/investing/2026/12/03/databricks-valuation-could-jump-22-in-4-months/",
+      "publisher": "24/7 Wall St.",
+      "time": 1796310513,
+      "title_ja": null,
+      "summary_ja": null,
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "ticker": "MU",
+      "title": "Sandisk Sells Only NAND. Micron Leans on HBM. So Why Do the Two Stocks Trade in Lockstep?",
+      "link": "https://www.tikr.com/blog/sandisk-sells-only-nand-micron-leans-on-hbm-so-why-do-the-two-stocks-trade-in-lockstep?ref=yahoofinance&tlnk=yf-261203-8fjggjx2",
+      "publisher": "TIKR",
+      "time": 1796310373,
+      "title_ja": null,
+      "summary_ja": null,
+      "tags": [
+        "semiconductor",
+        "ai"
+      ]
+    },
+    {
+      "ticker": "AVGO",
+      "title": "A Once-in-a-Decade Opportunity: Broadcom Is One of the Smartest Stocks You Can Buy Right Now",
+      "link": "https://www.fool.com/investing/2026/12/03/a-once-in-a-decade-opportunity-broadcom-is-one-of-the-smartest-stocks-you-can-buy-right-now/",
+      "publisher": "Motley Fool",
+      "time": 1796310302,
+      "title_ja": null,
+      "summary_ja": null,
+      "tags": [
+        "semiconductor",
+        "ai"
+      ]
+    },
+    {
+      "ticker": "MU",
+      "title": "Micron Could Be Sitting on One of the Biggest Opportunities in the AI Revolution",
+      "link": "https://247wallst.com/investing/2026/12/03/micron-could-be-sitting-on-one-of-the-biggest-opportunities-in-the-ai-revolution/",
+      "publisher": "24/7 Wall St.",
+      "time": 1796310268,
+      "title_ja": null,
+      "summary_ja": null,
+      "tags": [
+        "semiconductor",
+        "ai"
+      ]
+    },
+    {
+      "ticker": "GOOGL",
+      "title": "Altcoins Crash As Alarms Raised About Crypto Security",
+      "link": "https://www.cryptoprowl.com/releases/altcoins-crash-as-alarms-raised-about-crypto-security-8194",
+      "publisher": "CryptoProwl",
+      "time": 1796310240,
+      "title_ja": null,
+      "summary_ja": null,
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "ticker": "SNOW",
+      "title": "Snowflake Rises Despite an EPS Miss as Growth Speeds Up",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/snowflake-rises-despite-eps-miss-150240032.html",
+      "publisher": "GuruFocus.com",
+      "time": 1796310160,
+      "title_ja": null,
+      "summary_ja": null,
+      "tags": [
+        "ai"
+      ]
+    },
+    {
       "ticker": "TSLA",
-      "title": "Cathie Wood’s ARK Sells Tesla And Buys SpaceX — Tesla Influencer Says A Merger Could Put 5 Musk Bets In One Stock",
-      "link": "https://stocktwits.com/news-articles/markets/equity/cathie-wood-ark-sells-tesla-buys-spacex-influencer-merger-5-musk-bets-one-stock/cN5TIoYR9Yo",
-      "publisher": "Stocktwits",
-      "time": 1796190751,
+      "title": "Subaru, BMW top Consumer Reports' auto brands again; Tesla notches best-ever finish",
+      "link": "https://finance.yahoo.com/markets/stocks/article/subaru-bmw-top-consumer-reports-auto-brands-again-tesla-notches-best-ever-finish-150000734.html",
+      "publisher": "Yahoo Finance",
+      "time": 1796310000,
+      "title_ja": null,
+      "summary_ja": null,
+      "tags": [
+        "physical_ai",
+        "ai"
+      ]
+    },
+    {
+      "ticker": "NVDA",
+      "title": "Smucker's stock in focus: Why an Uncrustables shortage is sweeping the nation",
+      "link": "https://finance.yahoo.com/video/smuckers-stock-in-focus-why-an-uncrustables-shortage-is-sweeping-the-nation-145906024.html",
+      "publisher": "Yahoo Finance Video",
+      "time": 1796309946,
+      "title_ja": null,
+      "summary_ja": null,
+      "tags": [
+        "semiconductor",
+        "ai",
+        "physical_ai"
+      ]
+    },
+    {
+      "ticker": "META",
+      "title": "Meta Faces Potential EU Fine Over Alleged Failures to Address Scam Advertisements on Facebook and Instagram",
+      "link": "https://investorshub.advfn.com/market-news/article/41211/meta-faces-potential-eu-fine-over-alleged-failures-to-address-scam-advertisements-on-facebook-and-instagram",
+      "publisher": "InvestorsHub",
+      "time": 1796309901,
+      "title_ja": null,
+      "summary_ja": null,
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "ticker": "TSLA",
+      "title": "Elon Musk Says Bitcoin Is ‘Safe For Now’",
+      "link": "https://www.cryptoprowl.com/releases/elon-musk-says-bitcoin-is-safe-for-now-8192",
+      "publisher": "CryptoProwl",
+      "time": 1796309880,
+      "title_ja": null,
+      "summary_ja": null,
+      "tags": [
+        "physical_ai",
+        "ai"
+      ]
+    },
+    {
+      "ticker": "GOOGL",
+      "title": "Quantinuum Soars 11% as Big Tech Backs Post-Quantum Push After NSA Warns of “A Significant Threat”",
+      "link": "https://www.tikr.com/blog/quantinuum-soars-11-as-big-tech-backs-post-quantum-push-after-nsa-warns-of-a-significant-threat?ref=yahoofinance&tlnk=yf-261203-rgcrfvwf",
+      "publisher": "TIKR",
+      "time": 1796309772,
+      "title_ja": null,
+      "summary_ja": null,
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "ticker": "AMD",
+      "title": "Meta’s Google Chip Deals Could Be Bad News for Nvidia Stock",
+      "link": "https://247wallst.com/investing/2026/12/03/metas-google-chip-deals-could-be-bad-news-for-nvidia-stock/",
+      "publisher": "24/7 Wall St.",
+      "time": 1796309528,
+      "title_ja": null,
+      "summary_ja": null,
+      "tags": [
+        "semiconductor",
+        "ai"
+      ]
+    },
+    {
+      "ticker": "GOOGL",
+      "title": "Google resolves another European antitrust dispute",
+      "link": "https://finance.yahoo.com/technology/articles/google-resolves-another-european-antitrust-144841637.html",
+      "publisher": "GuruFocus.com",
+      "time": 1796309321,
+      "title_ja": null,
+      "summary_ja": null,
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "ticker": "AVGO",
+      "title": "Bitcoin falls, cybersecurity and quantum rise as encryption fears ripple through crypto market: AlphaCheck",
+      "link": "https://finance.yahoo.com/markets/article/bitcoin-plunges-10-as-encryption-panic-ripples-through-crypto-market-alphacheck-144745215.html",
+      "publisher": "Yahoo Finance",
+      "time": 1796309265,
+      "title_ja": null,
+      "summary_ja": null,
+      "tags": [
+        "semiconductor",
+        "ai"
+      ]
+    },
+    {
+      "ticker": "MU",
+      "title": "Jim Cramer Says Micron Trades at Just 4 Times Forward Earnings Despite a 156% Rally",
+      "link": "https://247wallst.com/investing/2026/12/03/jim-cramer-says-micron-trades-at-just-4-times-forward-earnings-despite-a-156-rally/",
+      "publisher": "24/7 Wall St.",
+      "time": 1796309246,
+      "title_ja": null,
+      "summary_ja": null,
+      "tags": [
+        "semiconductor",
+        "ai"
+      ]
+    },
+    {
+      "ticker": "TXN",
+      "title": "Where Did Intel Fall Behind Texas Instruments?",
+      "link": "https://www.trefis.com/stock/intc/articles/631012/where-did-intel-fall-behind-texas-instruments/2026-12-03",
+      "publisher": "Trefis",
+      "time": 1796309144,
+      "title_ja": null,
+      "summary_ja": null,
+      "tags": [
+        "semiconductor"
+      ]
+    },
+    {
+      "ticker": "AMAT",
+      "title": "Follow the Smart Money: Billionaire Investor Ray Dalio Piled Into These 5 AI Stocks Last Quarter",
+      "link": "https://www.fool.com/investing/2026/12/03/follow-the-smart-money-billionaire-investor-ray-dalio-was-recently-piling-into-these-5-ai-stocks/",
+      "publisher": "Motley Fool",
+      "time": 1796308921,
+      "title_ja": null,
+      "summary_ja": null,
+      "tags": [
+        "semiconductor"
+      ]
+    },
+    {
+      "ticker": "TSLA",
+      "title": "Tesla shareholder meeting: Will Elon Musk discuss SpaceX merger?",
+      "link": "https://finance.yahoo.com/video/tesla-shareholder-meeting-will-elon-musk-discuss-spacex-merger-144132288.html",
+      "publisher": "Yahoo Finance Video",
+      "time": 1796308892,
+      "title_ja": null,
+      "summary_ja": null,
+      "tags": [
+        "physical_ai",
+        "ai"
+      ]
+    },
+    {
+      "ticker": "ORCL",
+      "title": "Strategy Leads Crypto Bloodbath -- Bitcoin Suffers Its Steepest Sell-Off in Months",
+      "link": "https://finance.yahoo.com/markets/crypto/articles/strategy-leads-crypto-bloodbath-bitcoin-143904817.html",
+      "publisher": "GuruFocus.com",
+      "time": 1796308744,
+      "title_ja": null,
+      "summary_ja": null,
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "ticker": "TXN",
+      "title": "Micron upgraded, Instacart downgraded: Wall Street's top analyst calls",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/micron-upgraded-instacart-downgraded-wall-143705030.html",
+      "publisher": "The Fly",
+      "time": 1796308625,
+      "title_ja": null,
+      "summary_ja": null,
+      "tags": [
+        "semiconductor"
+      ]
+    },
+    {
+      "ticker": "PLTR",
+      "title": "Palantir Just Got Major Wall Street Vote of Confidence",
+      "link": "https://finance.yahoo.com/technology/ai/articles/palantir-just-got-major-wall-143653540.html",
+      "publisher": "GuruFocus.com",
+      "time": 1796308613,
+      "title_ja": null,
+      "summary_ja": null,
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "ticker": "AMD",
+      "title": "New Jobless Claims Fall to 1969 Levels, Huang Back on the Hill",
+      "link": "https://finance.yahoo.com/economy/articles/jobless-claims-fall-1969-levels-143600502.html",
+      "publisher": "Zacks",
+      "time": 1796308560,
+      "title_ja": null,
+      "summary_ja": null,
+      "tags": [
+        "semiconductor",
+        "ai"
+      ]
+    },
+    {
+      "ticker": "ASML",
+      "title": "Update: Market Chatter: ASML's China Exports at Risk as Dutch Lawmakers Oppose US Bill",
+      "link": "https://finance.yahoo.com/economy/policy/articles/market-chatter-asml-apos-china-143551756.html",
+      "publisher": "MT Newswires",
+      "time": 1796308551,
+      "title_ja": null,
+      "summary_ja": null,
+      "tags": [
+        "semiconductor"
+      ]
+    },
+    {
+      "ticker": "AMZN",
+      "title": "What to know about Amazon's new open-source AI model 'Ergo'",
+      "link": "https://finance.yahoo.com/video/what-to-know-about-amazons-new-open-source-ai-model-ergo-142806789.html",
+      "publisher": "Yahoo Finance Video",
+      "time": 1796308086,
+      "title_ja": null,
+      "summary_ja": null,
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "ticker": "AMZN",
+      "title": "Why Amazon, Nvidia, and Google are giving away AI models for free",
+      "link": "https://finance.yahoo.com/video/why-amazon-nvidia-and-google-are-giving-away-ai-models-for-free-142305921.html",
+      "publisher": "Yahoo Finance Video",
+      "time": 1796307785,
+      "title_ja": null,
+      "summary_ja": null,
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "ticker": "CRM",
+      "title": "Salesforce stock slides as outlook renews AI competition fears",
+      "link": "https://finance.yahoo.com/video/salesforce-stock-slides-as-outlook-renews-ai-competition-fears-141240744.html",
+      "publisher": "Yahoo Finance Video",
+      "time": 1796307160,
+      "title_ja": null,
+      "summary_ja": null,
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "ticker": "AMD",
+      "title": "NVIDIA Falls 3% Ahead of Jensen Huang’s Senate Hearing as Cathie Wood Trims Stake; Broadcom Holds Steady, AMD Little Changed",
+      "link": "https://247wallst.com/investing/2026/12/03/nvidia-falls-3-ahead-of-jensen-huangs-senate-hearing-as-cathie-wood-trims-stake-broadcom-holds-steady-amd-little-changed/",
+      "publisher": "24/7 Wall St.",
+      "time": 1796307114,
+      "title_ja": null,
+      "summary_ja": null,
+      "tags": [
+        "semiconductor",
+        "ai"
+      ]
+    },
+    {
+      "ticker": "META",
+      "title": "CoreWeave (CRWV) Stock Trades At A Discount To AI Rivals",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/coreweave-crwv-stock-trades-discount-141154654.html",
+      "publisher": "Simply Wall St.",
+      "time": 1796307114,
+      "title_ja": null,
+      "summary_ja": null,
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "ticker": "MRVL",
+      "title": "What Moved Astera Labs Stock?",
+      "link": "https://www.trefis.com/stock/alab/articles/631123/what-moved-astera-labs-stock/2026-12-03",
+      "publisher": "Trefis",
+      "time": 1796306905,
+      "title_ja": null,
+      "summary_ja": null,
+      "tags": [
+        "semiconductor",
+        "ai"
+      ]
+    },
+    {
+      "ticker": "MDB",
+      "title": "Why Is MongoDB Stock Falling After Earnings?",
+      "link": "https://www.trefis.com/stock/mdb/articles/631120/why-is-mongodb-stock-falling-after-earnings/2026-12-03",
+      "publisher": "Trefis",
+      "time": 1796306905,
+      "title_ja": null,
+      "summary_ja": null,
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "ticker": "MRVL",
+      "title": "Credo’s Revenue Doubled, but One Customer Is “Approximately 50%” of It. Here’s the Plan to Fix That",
+      "link": "https://www.tikr.com/blog/credos-revenue-doubled-but-one-customer-is-approximately-50-of-it-heres-the-plan-to-fix-that?ref=yahoofinance&tlnk=yf-261203-5gcc96c5",
+      "publisher": "TIKR",
+      "time": 1796306734,
+      "title_ja": null,
+      "summary_ja": null,
+      "tags": [
+        "semiconductor",
+        "ai"
+      ]
+    },
+    {
+      "ticker": "TSM",
+      "title": "Buy 5 Big Data Behemoths to Strengthen Your Portfolio in December",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/buy-5-big-data-behemoths-140500883.html",
+      "publisher": "Zacks",
+      "time": 1796306700,
+      "title_ja": null,
+      "summary_ja": null,
+      "tags": [
+        "semiconductor"
+      ]
+    },
+    {
+      "ticker": "MDB",
+      "title": "Should MongoDB's Post-Earnings Drop Worry You?",
+      "link": "https://www.trefis.com/stock/mdb/articles/630950/should-mongodb-s-post-earnings-drop-worry-you/2026-12-03",
+      "publisher": "Trefis",
+      "time": 1796306646,
+      "title_ja": null,
+      "summary_ja": null,
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "ticker": "AMD",
+      "title": "Goldman shuffles chip ratings: Micron, MKS up; NXP, Onsemi, Camtek down",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/goldman-shuffles-chip-ratings-micron-135916467.html",
+      "publisher": "Investing.com",
+      "time": 1796306356,
+      "title_ja": null,
+      "summary_ja": null,
+      "tags": [
+        "semiconductor",
+        "ai"
+      ]
+    },
+    {
+      "ticker": "ALAB",
+      "title": "Jim Cramer Says Thermo Fisher Stock Is Going to $1,000",
+      "link": "https://247wallst.com/investing/2026/12/03/jim-cramer-says-thermo-fisher-stock-is-going-to-1000/",
+      "publisher": "24/7 Wall St.",
+      "time": 1796305997,
+      "title_ja": null,
+      "summary_ja": null,
+      "tags": [
+        "semiconductor",
+        "ai"
+      ]
+    },
+    {
+      "ticker": "ISRG",
+      "title": "What Would A Short Seller Say About Stryker Now?",
+      "link": "https://www.trefis.com/stock/syk/articles/631119/what-would-a-short-seller-say-about-stryker-now/2026-12-03",
+      "publisher": "Trefis",
+      "time": 1796305645,
+      "title_ja": null,
+      "summary_ja": null,
+      "tags": [
+        "physical_ai"
+      ]
+    },
+    {
+      "ticker": "MRVL",
+      "title": "Millennium Added $1B+ to Broadcom While Dalio Cut Marvell Again—Why Hedge Funds Favor Broadcom’s Scale",
+      "link": "https://247wallst.com/investing/2026/12/03/millennium-added-1b-to-broadcom-while-dalio-cut-marvell-again-why-hedge-funds-favor-broadcoms-scale/",
+      "publisher": "24/7 Wall St.",
+      "time": 1796305546,
+      "title_ja": null,
+      "summary_ja": null,
+      "tags": [
+        "semiconductor",
+        "ai"
+      ]
+    },
+    {
+      "ticker": "DDOG",
+      "title": "MongoDB Crashes Again, Down 35% in 6 Months: This Sell Side Firm Says 70% Gains Lie Ahead After Latest Revisions",
+      "link": "https://247wallst.com/investing/2026/12/03/mongodb-crashes-again-down-35-in-6-months-this-sell-side-firm-says-70-gains-lie-ahead-after-latest-revisions/",
+      "publisher": "24/7 Wall St.",
+      "time": 1796305510,
+      "title_ja": null,
+      "summary_ja": null,
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "ticker": "META",
+      "title": "Update: Market Chatter: Meta Nearing Deal to Rent AI Chips from Google-Blackstone Venture",
+      "link": "https://finance.yahoo.com/technology/ai/articles/market-chatter-meta-nearing-deal-134320555.html",
+      "publisher": "MT Newswires",
+      "time": 1796305400,
+      "title_ja": null,
+      "summary_ja": null,
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "ticker": "ORCL",
+      "title": "Oracle’s Revenue “Has Been Flat for 15 Years” After Inflation, Says Ed Zitron. Now It’s Backing OpenAI",
+      "link": "https://www.tikr.com/blog/oracle-revenue-flat-15-years-ed-zitron-openai?ref=yahoofinance&tlnk=yf-261203-r22mmx4j",
+      "publisher": "TIKR",
+      "time": 1796304675,
+      "title_ja": null,
+      "summary_ja": null,
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "ticker": "ARM",
+      "title": "AWS CEO: Meta’s Muse Runs on “Tens of Millions of Graviton Cores.” Amazon Wins Either Way",
+      "link": "https://www.tikr.com/blog/aws-graviton-meta-muse-agent-amazon-cloud-revenue?ref=yahoofinance&tlnk=yf-261203-cmm3qh52",
+      "publisher": "TIKR",
+      "time": 1796304492,
+      "title_ja": null,
+      "summary_ja": null,
+      "tags": [
+        "semiconductor",
+        "ai"
+      ]
+    },
+    {
+      "ticker": "ORCL",
+      "title": "Prediction: This Is What Will Happen to Oracle Stock in December",
+      "link": "https://www.fool.com/investing/2026/12/03/prediction-this-is-what-will-happen-to-oracle-stock-in-december/",
+      "publisher": "Motley Fool",
+      "time": 1796304242,
+      "title_ja": null,
+      "summary_ja": null,
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "ticker": "SMCI",
+      "title": "How Deep Could Super Micro Stock's Next Fall Go?",
+      "link": "https://www.trefis.com/stock/smci/articles/630937/how-deep-could-super-micro-stock-s-next-fall-go/2026-12-03",
+      "publisher": "Trefis",
+      "time": 1796304150,
+      "title_ja": null,
+      "summary_ja": null,
+      "tags": [
+        "semiconductor",
+        "ai"
+      ]
+    },
+    {
+      "ticker": "ASML",
+      "title": "J.P. Morgan Top Picks for 2027 Are Chip Equipment Makers Seen as Safe Havens",
+      "link": "https://finance.yahoo.com/technology/articles/j-p-morgan-top-picks-132149752.html",
+      "publisher": "Investing.com",
+      "time": 1796304109,
+      "title_ja": null,
+      "summary_ja": null,
+      "tags": [
+        "semiconductor"
+      ]
+    },
+    {
+      "ticker": "AVAV",
+      "title": "AeroVironment (AVAV) Q2 Earnings on the Horizon: Analysts' Insights on Key Performance Measures",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/aerovironment-avav-q2-earnings-horizon-131514781.html",
+      "publisher": "Zacks",
+      "time": 1796303714,
+      "title_ja": null,
+      "summary_ja": null,
+      "tags": [
+        "physical_ai"
+      ]
+    },
+    {
+      "ticker": "SERV",
+      "title": "How Is T Mobile US (TMUS) Turning 5G Into Live AI Experiences?",
+      "link": "https://finance.yahoo.com/technology/ai/articles/t-mobile-us-tmus-turning-131308154.html",
+      "publisher": "Simply Wall St.",
+      "time": 1796303588,
+      "title_ja": null,
+      "summary_ja": null,
+      "tags": [
+        "physical_ai"
+      ]
+    },
+    {
+      "ticker": "MDB",
+      "title": "Best Growth Stocks to Buy for December 3rd",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/best-growth-stocks-buy-december-130800316.html",
+      "publisher": "Zacks",
+      "time": 1796303280,
+      "title_ja": null,
+      "summary_ja": null,
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "ticker": "ISRG",
+      "title": "Here's Why You Should Retain iRhythm Stock in Your Portfolio for Now",
+      "link": "https://finance.yahoo.com/healthcare/articles/heres-why-retain-irhythm-stock-130800017.html",
+      "publisher": "Zacks",
+      "time": 1796303280,
+      "title_ja": null,
+      "summary_ja": null,
+      "tags": [
+        "physical_ai"
+      ]
+    },
+    {
+      "ticker": "ISRG",
+      "title": "GEHC Expands AI Collaboration With DeepHealth Into X-ray Imaging",
+      "link": "https://finance.yahoo.com/healthcare/articles/gehc-expands-ai-collaboration-deephealth-130700748.html",
+      "publisher": "Zacks",
+      "time": 1796303220,
+      "title_ja": null,
+      "summary_ja": null,
+      "tags": [
+        "physical_ai"
+      ]
+    },
+    {
+      "ticker": "ISRG",
+      "title": "Zacks.com featured highlights include Intuitive Surgical, Fabrinet and RTX",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/zacks-com-featured-highlights-intuitive-130600389.html",
+      "publisher": "Zacks",
+      "time": 1796303160,
+      "title_ja": null,
+      "summary_ja": null,
+      "tags": [
+        "physical_ai"
+      ]
+    },
+    {
+      "ticker": "PLTR",
+      "title": "Palantir Stock Monitors Multiple Buy Points. Wall Street Watches.",
+      "link": "https://www.investors.com/research/ibd-stock-analysis/palantir-stock-pltr-monitors-multiple-buy-points-wall-street-watches/?src=A00220&yptr=yahoo",
+      "publisher": "Investor's Business Daily",
+      "time": 1796302841,
+      "title_ja": null,
+      "summary_ja": null,
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "ticker": "NVDA",
+      "title": "Nvidia stock falls as Jensen Huang appears before Congress, rest of chip sector rises",
+      "link": "https://finance.yahoo.com/markets/article/nvidia-stock-falls-ahead-of-jensen-huangs-testimony-before-congress-143542251.html",
+      "publisher": "Yahoo Finance",
+      "time": 1796302803,
+      "title_ja": null,
+      "summary_ja": null,
+      "tags": [
+        "semiconductor",
+        "ai",
+        "physical_ai"
+      ]
+    },
+    {
+      "ticker": "DDOG",
+      "title": "Should You Invest in MongoDB Stock After Its Q3 Earnings Beat?",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/invest-mongodb-stock-q3-earnings-125400212.html",
+      "publisher": "Zacks",
+      "time": 1796302440,
+      "title_ja": null,
+      "summary_ja": null,
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "ticker": "MPWR",
+      "title": "Implied Volatility Surging for Monolithic Power Systems Stock Options",
+      "link": "https://finance.yahoo.com/markets/options/articles/implied-volatility-surging-monolithic-power-125200956.html",
+      "publisher": "Zacks",
+      "time": 1796302320,
+      "title_ja": null,
+      "summary_ja": null,
+      "tags": [
+        "semiconductor"
+      ]
+    },
+    {
+      "ticker": "ON",
+      "title": "ON Semi’s Reliance on Auto Market Will Weigh on the Stock, Says Goldman as It Cuts to Sell",
+      "link": "https://www.barrons.com/articles/on-semiconductor-stock-sell-goldman-c60abdf8?siteid=yhoof2&yptr=yahoo",
+      "publisher": "Barrons.com",
+      "time": 1796301780,
+      "title_ja": null,
+      "summary_ja": null,
+      "tags": [
+        "semiconductor",
+        "physical_ai"
+      ]
+    },
+    {
+      "ticker": "MRVL",
+      "title": "Marvell Stock Has Halved. Too Early To Buy?",
+      "link": "https://www.trefis.com/stock/mrvl/articles/631000/marvell-stock-has-halved-too-early-to-buy/2026-12-03",
+      "publisher": "Trefis",
+      "time": 1796301352,
+      "title_ja": null,
+      "summary_ja": null,
+      "tags": [
+        "semiconductor",
+        "ai"
+      ]
+    },
+    {
+      "ticker": "LRCX",
+      "title": "Buy, Sell Or Hold Nvidia Stock At $152?",
+      "link": "https://www.trefis.com/stock/nvda/articles/629552/buy-sell-or-hold-nvidia-stock-at-152/2026-12-03",
+      "publisher": "Trefis",
+      "time": 1796300957,
+      "title_ja": null,
+      "summary_ja": null,
+      "tags": [
+        "semiconductor"
+      ]
+    },
+    {
+      "ticker": "MCHP",
+      "title": "SpaceX’s Orbital Data Centers Face “8,000 to 24,000 Bit Flips per Second,” per Software Pioneer Grady Booch",
+      "link": "https://www.tikr.com/blog/spacexs-orbital-data-centers-face-8000-to-24000-bit-flips-per-second-per-software-pioneer-grady-booch?ref=yahoofinance&tlnk=yf-261203-qc6whrm4",
+      "publisher": "TIKR",
+      "time": 1796300380,
+      "title_ja": null,
+      "summary_ja": null,
+      "tags": [
+        "semiconductor"
+      ]
+    },
+    {
+      "ticker": "TSM",
+      "title": "Taiwan Semiconductor Just Dropped 24% to $371—Why I Can’t Stop Buying Before Wall Street Wakes Up",
+      "link": "https://247wallst.com/investing/2026/12/03/taiwan-semiconductor-just-dropped-24-to-371-why-i-cant-stop-buying-before-wall-street-wakes-up/",
+      "publisher": "24/7 Wall St.",
+      "time": 1796300145,
+      "title_ja": null,
+      "summary_ja": null,
+      "tags": [
+        "semiconductor"
+      ]
+    },
+    {
+      "ticker": "CRDO",
+      "title": "Top 3 Growth Stocks To Watch In December 2026",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/top-3-growth-stocks-watch-121402968.html",
+      "publisher": "Simply Wall St.",
+      "time": 1796300042,
+      "title_ja": null,
+      "summary_ja": null,
+      "tags": [
+        "semiconductor",
+        "ai"
+      ]
+    },
+    {
+      "ticker": "AMAT",
+      "title": "Your Applied Materials Stock Halved While Sales Hit Records",
+      "link": "https://www.trefis.com/stock/amat/articles/630888/your-applied-materials-stock-halved-while-sales-hit-records/2026-12-03",
+      "publisher": "Trefis",
+      "time": 1796299504,
+      "title_ja": null,
+      "summary_ja": null,
+      "tags": [
+        "semiconductor"
+      ]
+    },
+    {
+      "ticker": "MPWR",
+      "title": "Why Are Buyers Paying 75x Earnings For Monolithic Power?",
+      "link": "https://www.trefis.com/stock/mpwr/articles/630954/why-are-buyers-paying-75x-earnings-for-monolithic-power/2026-12-03",
+      "publisher": "Trefis",
+      "time": 1796299374,
+      "title_ja": null,
+      "summary_ja": null,
+      "tags": [
+        "semiconductor"
+      ]
+    },
+    {
+      "ticker": "NVDA",
+      "title": "Nvidia CEO testimony live: Jensen Huang appears before Senate Banking Committee",
+      "link": "https://finance.yahoo.com/technology/live/nvidia-ceo-testimony-live-jensen-huang-appears-before-senate-banking-committee-120000965.html",
+      "publisher": "Yahoo Finance",
+      "time": 1796299200,
+      "title_ja": null,
+      "summary_ja": null,
+      "tags": [
+        "semiconductor",
+        "ai",
+        "physical_ai"
+      ]
+    },
+    {
+      "ticker": "AMZN",
+      "title": "Why Jeff Bezos gave his AI away for free",
+      "link": "https://finance.yahoo.com/video/why-jeff-bezos-gave-ai-120000543.html",
+      "publisher": "Yahoo Finance Video",
+      "time": 1796299200,
+      "title_ja": null,
+      "summary_ja": null,
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "ticker": "NXPI",
+      "title": "NXP Semiconductors Vs Micron: Which Stock Is The Better Buy?",
+      "link": "https://www.trefis.com/stock/nxpi/articles/630870/nxp-semiconductors-vs-micron-which-stock-is-the-better-buy/2026-12-03",
+      "publisher": "Trefis",
+      "time": 1796298312,
+      "title_ja": null,
+      "summary_ja": null,
+      "tags": [
+        "semiconductor",
+        "physical_ai"
+      ]
+    },
+    {
+      "ticker": "TSM",
+      "title": "Taiwan Matches China As US Supplier. Is Nvidia Exposed?",
+      "link": "https://www.trefis.com/stock/tsm/articles/630747/taiwan-matches-china-as-us-supplier-is-nvidia-exposed/2026-12-03",
+      "publisher": "Trefis",
+      "time": 1796298060,
+      "title_ja": null,
+      "summary_ja": null,
+      "tags": [
+        "semiconductor"
+      ]
+    },
+    {
+      "ticker": "ASML",
+      "title": "Tesla Stocks Slip 1.15% as Terafab Chip Plant Faces Delays",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/tesla-stocks-slip-1-15-113009911.html",
+      "publisher": "GuruFocus.com",
+      "time": 1796297409,
+      "title_ja": null,
+      "summary_ja": null,
+      "tags": [
+        "semiconductor"
+      ]
+    },
+    {
+      "ticker": "ASML",
+      "title": "Market Chatter: ASML's China Exports at Risk as Dutch Lawmakers Oppose US Bill",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/market-chatter-asml-apos-china-112726181.html",
+      "publisher": "MT Newswires",
+      "time": 1796297246,
+      "title_ja": null,
+      "summary_ja": null,
+      "tags": [
+        "semiconductor"
+      ]
+    },
+    {
+      "ticker": "QCOM",
+      "title": "Musk Says “RAM Is Super Expensive,” So Tesla Cut Its Next Chip’s Memory 25%. What It Means for Micron",
+      "link": "https://www.tikr.com/blog/musk-says-ram-is-super-expensive-so-tesla-cut-its-next-chips-memory-25-what-it-means-for-micron?ref=yahoofinance&tlnk=yf-261203-w4hj8pg2",
+      "publisher": "TIKR",
+      "time": 1796296828,
+      "title_ja": null,
+      "summary_ja": null,
+      "tags": [
+        "semiconductor"
+      ]
+    },
+    {
+      "ticker": "SMCI",
+      "title": "Nvidia Drops 3% After Huang's Testimony. Sell Before He Testifies Again?",
+      "link": "https://www.trefis.com/stock/nvda/articles/630522/nvidia-drops-3-before-huang-s-senate-hearing-sell-now/2026-12-03",
+      "publisher": "Trefis",
+      "time": 1796295792,
+      "title_ja": null,
+      "summary_ja": null,
+      "tags": [
+        "semiconductor",
+        "ai"
+      ]
+    },
+    {
+      "ticker": "DDOG",
+      "title": "Has Buying The Dips In Datadog Stock Paid Off?",
+      "link": "https://www.trefis.com/stock/ddog/articles/630865/has-buying-the-dips-in-datadog-stock-paid-off/2026-12-03",
+      "publisher": "Trefis",
+      "time": 1796295663,
+      "title_ja": null,
+      "summary_ja": null,
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "ticker": "MDB",
+      "title": "Why MongoDB Fell 19% Despite Solid Cash Flow",
+      "link": "https://www.trefis.com/stock/mdb/articles/630836/why-mongodb-fell-19-despite-solid-cash-flow/2026-12-03",
+      "publisher": "Trefis",
+      "time": 1796295663,
+      "title_ja": null,
+      "summary_ja": null,
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "ticker": "NET",
+      "title": "The NSA just issued a chilling security warning. CrowdStrike, Cloudflare and Palo Alto Networks stocks are soaring",
+      "link": "https://finance.yahoo.com/markets/article/the-nsa-just-issued-a-chilling-security-warning-crowdstrike-cloudflare-and-palo-alto-networks-stocks-are-soaring-102536720.html",
+      "publisher": "Yahoo Finance",
+      "time": 1796293536,
+      "title_ja": null,
+      "summary_ja": null,
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "ticker": "RKLB",
+      "title": "Within 5 Years, Musk Sees SpaceX Launching More AI Each Year Than “the Cumulative Total on Earth”",
+      "link": "https://www.tikr.com/blog/within-5-years-musk-sees-spacex-launching-more-ai-each-year-than-the-cumulative-total-on-earth?ref=yahoofinance&tlnk=yf-261203-rj4769qf",
+      "publisher": "TIKR",
+      "time": 1796293221,
+      "title_ja": null,
+      "summary_ja": null,
+      "tags": [
+        "physical_ai"
+      ]
+    },
+    {
+      "ticker": "SMCI",
+      "title": "Dell Is Up 20% in a Week but Still 40% Off Its High. Time to Buy?",
+      "link": "https://www.tikr.com/blog/dell-is-up-20-in-a-week-but-still-40-off-its-high-time-to-buy?ref=yahoofinance&tlnk=yf-261203-jq5vgpcf",
+      "publisher": "TIKR",
+      "time": 1796292891,
+      "title_ja": null,
+      "summary_ja": null,
+      "tags": [
+        "semiconductor",
+        "ai"
+      ]
+    },
+    {
+      "ticker": "PLTR",
+      "title": "Palantir Soars 12% in a Week on a $300 Million Poland Deal. Stifel Calls It a “Clear Sovereign AI Beneficiary”",
+      "link": "https://www.tikr.com/blog/palantir-soars-12-in-a-week-on-a-300-million-poland-deal-stifel-calls-it-a-clear-sovereign-ai-beneficiary?ref=yahoofinance&tlnk=yf-261203-32x9jm76",
+      "publisher": "TIKR",
+      "time": 1796291533,
+      "title_ja": null,
+      "summary_ja": null,
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "ticker": "RKLB",
+      "title": "Rocket Lab Just Gained 24% in a Week: Take Profits, or Buy More?",
+      "link": "https://www.tikr.com/blog/rocket-lab-just-gained-24-in-a-week-take-profits-or-buy-more?ref=yahoofinance&tlnk=yf-261203-7wmcp6h7",
+      "publisher": "TIKR",
+      "time": 1796291435,
+      "title_ja": null,
+      "summary_ja": null,
+      "tags": [
+        "physical_ai"
+      ]
+    },
+    {
+      "ticker": "SMCI",
+      "title": "Super Micro Is Still Down 13% This Year. Is It Time to Sell, or Load Up?",
+      "link": "https://www.tikr.com/blog/super-micro-is-still-down-13-this-year-is-it-time-to-sell-or-load-up?ref=yahoofinance&tlnk=yf-261203-36vfm26p",
+      "publisher": "TIKR",
+      "time": 1796291243,
+      "title_ja": null,
+      "summary_ja": null,
+      "tags": [
+        "semiconductor",
+        "ai"
+      ]
+    },
+    {
+      "ticker": "PTC",
+      "title": "PTC (PTC), What Is Behind The Fresh Attention On The Stock?",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/ptc-ptc-behind-fresh-attention-092135303.html",
+      "publisher": "Simply Wall St.",
+      "time": 1796289695,
+      "title_ja": null,
+      "summary_ja": null,
+      "tags": [
+        "physical_ai",
+        "ai"
+      ]
+    },
+    {
+      "ticker": "MPWR",
+      "title": "Nvidia Slide Puts Monolithic Power Systems Stock And AI Chip Alternatives In Focus",
+      "link": "https://finance.yahoo.com/technology/ai/articles/nvidia-slide-puts-monolithic-power-091545855.html",
+      "publisher": "Simply Wall St.",
+      "time": 1796289345,
+      "title_ja": null,
+      "summary_ja": null,
+      "tags": [
+        "semiconductor"
+      ]
+    },
+    {
+      "ticker": "QCOM",
+      "title": "Qualcomm (QCOM) Stock Looks Near Fair Value On Fresh AI Rally Optimism",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/qualcomm-qcom-stock-looks-near-091440345.html",
+      "publisher": "Simply Wall St.",
+      "time": 1796289280,
+      "title_ja": null,
+      "summary_ja": null,
+      "tags": [
+        "semiconductor"
+      ]
+    },
+    {
+      "ticker": "NOW",
+      "title": "Microsoft’s Copilot Has “Less Than 50 Million” Users, per Karen Finerman. That’s a Problem for Its Capex",
+      "link": "https://www.tikr.com/blog/microsofts-copilot-has-less-than-50-million-users-per-karen-finerman-thats-a-problem-for-its-capex?ref=yahoofinance&tlnk=yf-261203-hvgwwm32",
+      "publisher": "TIKR",
+      "time": 1796289017,
+      "title_ja": null,
+      "summary_ja": null,
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "ticker": "PTC",
+      "title": "Is PTC (PTC) A Bargain After Its AI Product Push?",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/ptc-ptc-bargain-ai-product-081103860.html",
+      "publisher": "Simply Wall St.",
+      "time": 1796285463,
       "title_ja": null,
       "summary_ja": null,
       "tags": [
@@ -526,10 +1302,10 @@
     },
     {
       "ticker": "PLTR",
-      "title": "Cathie Wood’s Ark Invest Snaps Up $6.1M In Robinhood After HOOD Stock Rebounds, Trims Tech Names",
-      "link": "https://stocktwits.com/news-articles/markets/equity/cathie-wood-s-ark-invest-snaps-up-6-1-m-in-robinhood-after-hood-stock-rebounds-trims-tech-names/cN5T46kR9YN",
+      "title": "Cathie Wood’s ARK Invest Sells Fintech Stock That Is Up 21% This Quarter, Trims NVDA, CRWD, PLTR Stakes",
+      "link": "https://stocktwits.com/news-articles/markets/equity/cathie-wood-s-ark-invest-sells-fintech-stock-that-is-up-21-this-quarter-trims-nvda-crwd-pltr-stakes/cN55SOTR9qV",
       "publisher": "Stocktwits",
-      "time": 1796189155,
+      "time": 1796284873,
       "title_ja": null,
       "summary_ja": null,
       "tags": [
@@ -537,11 +1313,225 @@
       ]
     },
     {
-      "ticker": "ISRG",
-      "title": "Intuitive Surgical (ISRG) Stock May Be 11% Undervalued Following AI Surgery Growth News",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/intuitive-surgical-isrg-stock-may-051453645.html",
+      "ticker": "PTC",
+      "title": "PTC (PTC) Unveiled Orion AI At PTC NEXT Barcelona",
+      "link": "https://finance.yahoo.com/technology/ai/articles/ptc-ptc-unveiled-orion-ai-071904654.html",
       "publisher": "Simply Wall St.",
-      "time": 1796188493,
+      "time": 1796282344,
+      "title_ja": null,
+      "summary_ja": null,
+      "tags": [
+        "physical_ai",
+        "ai"
+      ]
+    },
+    {
+      "ticker": "CRDO",
+      "title": "Rosenblatt Just Cut Its Credo Target From $235 to $140",
+      "link": "https://www.tikr.com/blog/rosenblatt-just-cut-its-credo-target-from-235-to-140?ref=yahoofinance&tlnk=yf-261203-mcgcx28w",
+      "publisher": "TIKR",
+      "time": 1796275200,
+      "title_ja": null,
+      "summary_ja": null,
+      "tags": [
+        "semiconductor",
+        "ai"
+      ]
+    },
+    {
+      "ticker": "AMAT",
+      "title": "Applied Materials Sees No AI Spending Slowdown, Expects Revenue to Rise Over 40%",
+      "link": "https://www.marketbeat.com/instant-alerts/event-applied-materials-sees-no-ai-spending-slowdown-expects-revenue-to-rise-over-40-2026-12-02/?utm_source=yahoofinance&utm_medium=yahoofinance",
+      "publisher": "MarketBeat",
+      "time": 1796274733,
+      "title_ja": null,
+      "summary_ja": null,
+      "tags": [
+        "semiconductor"
+      ]
+    },
+    {
+      "ticker": "AMAT",
+      "title": "South Korea’s Chip Exports Jumped 265% in November. That’s Bad News for Memory Bears on SK Hynix and Micron",
+      "link": "https://www.tikr.com/blog/south-koreas-chip-exports-jumped-265-in-november-thats-bad-news-for-memory-bears-on-sk-hynix-and-micron?ref=yahoofinance&tlnk=yf-261203-vc6rm8c9",
+      "publisher": "TIKR",
+      "time": 1796272260,
+      "title_ja": null,
+      "summary_ja": null,
+      "tags": [
+        "semiconductor"
+      ]
+    },
+    {
+      "ticker": "ALAB",
+      "title": "Marvell Erases a 6% Premarket Drop as Its Record Quarter Outweighs Doubts About the Lumentum Deal’s Math",
+      "link": "https://www.tikr.com/blog/marvell-erases-a-6-premarket-drop-as-its-record-quarter-outweighs-doubts-about-the-lumentum-deals-math?ref=yahoofinance&tlnk=yf-261202-2mr42rx4",
+      "publisher": "TIKR",
+      "time": 1796265657,
+      "title_ja": null,
+      "summary_ja": null,
+      "tags": [
+        "semiconductor",
+        "ai"
+      ]
+    },
+    {
+      "ticker": "ALAB",
+      "title": "Lumentum Ends Higher With Marvell After a Premarket Slide. Marvell’s CEO Is “Increasingly Optimistic” the Deal Closes by 2027",
+      "link": "https://www.tikr.com/blog/lumentum-ends-higher-with-marvell-after-a-premarket-slide-marvells-ceo-is-increasingly-optimistic-the-deal-closes-by-2027?ref=yahoofinance&tlnk=yf-261202-r29vx22p",
+      "publisher": "TIKR",
+      "time": 1796265624,
+      "title_ja": null,
+      "summary_ja": null,
+      "tags": [
+        "semiconductor",
+        "ai"
+      ]
+    },
+    {
+      "ticker": "CRDO",
+      "title": "Credo Technology Group: 3 Key Takeaways for Long-Term Investors",
+      "link": "https://www.fool.com/earnings/takeaways/2026/12/02/credo-technology-group-3-key-takeaways-for-long-term-investors/",
+      "publisher": "Motley Fool",
+      "time": 1796265561,
+      "title_ja": null,
+      "summary_ja": null,
+      "tags": [
+        "semiconductor",
+        "ai"
+      ]
+    },
+    {
+      "ticker": "ALAB",
+      "title": "Nvidia, Marvell, Astera Labs, Berkshire, MongoDB, and More Stocks That Explain Today’s Market",
+      "link": "https://www.barrons.com/articles/stock-movers-99e4865e?siteid=yhoof2&yptr=yahoo",
+      "publisher": "Barrons.com",
+      "time": 1796259900,
+      "title_ja": null,
+      "summary_ja": null,
+      "tags": [
+        "semiconductor",
+        "ai"
+      ]
+    },
+    {
+      "ticker": "CRDO",
+      "title": "Why Credo Technology Group Stock Tumbled Today",
+      "link": "https://www.fool.com/investing/2026/12/02/why-credo-technology-group-stock-tumbled-today/",
+      "publisher": "Motley Fool",
+      "time": 1796259437,
+      "title_ja": null,
+      "summary_ja": null,
+      "tags": [
+        "semiconductor",
+        "ai"
+      ]
+    },
+    {
+      "ticker": "ON",
+      "title": "Oil And Natural Gas (NSEI:ONGC) Stock Fair Value Edges Lower On Mixed Analyst Views",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/oil-natural-gas-nsei-ongc-232246901.html",
+      "publisher": "Simply Wall St.",
+      "time": 1796253766,
+      "title_ja": null,
+      "summary_ja": null,
+      "tags": [
+        "semiconductor",
+        "physical_ai"
+      ]
+    },
+    {
+      "ticker": "ARM",
+      "title": "Advanced Micro Devices And 2 Other High Growth Stocks To Watch",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/advanced-micro-devices-2-other-232145317.html",
+      "publisher": "Simply Wall St.",
+      "time": 1796253705,
+      "title_ja": null,
+      "summary_ja": null,
+      "tags": [
+        "semiconductor",
+        "ai"
+      ]
+    },
+    {
+      "ticker": "PATH",
+      "title": "Stock Market Today, Dec. 2: UiPath Slides Ahead of Earnings as Analysts Cut Price Targets",
+      "link": "https://www.fool.com/coverage/stock-market-today/2026/12/02/stock-market-today-dec-2-uipath-slides-ahead-of-earnings-as-analysts-cut-price-targets/",
+      "publisher": "Motley Fool",
+      "time": 1796252688,
+      "title_ja": null,
+      "summary_ja": null,
+      "tags": [
+        "ai",
+        "physical_ai"
+      ]
+    },
+    {
+      "ticker": "RKLB",
+      "title": "Redwire vs. Rocket Lab: Which Space Infrastructure Is a Better Buy for 2027?",
+      "link": "https://www.fool.com/coverage/better-buy/2026/12/02/redwire-vs-rocket-lab-which-space-infrastructure-is-a-better-buy-for-2027/",
+      "publisher": "Motley Fool",
+      "time": 1796251802,
+      "title_ja": null,
+      "summary_ja": null,
+      "tags": [
+        "physical_ai"
+      ]
+    },
+    {
+      "ticker": "MSFT",
+      "title": "Snowflake stock soars on solid Q3 revenue, expanded Microsoft deal",
+      "link": "https://finance.yahoo.com/markets/article/snowflake-stock-soars-on-solid-q3-revenue-expanded-microsoft-deal-220011428.html",
+      "publisher": "Yahoo Finance",
+      "time": 1796248811,
+      "title_ja": null,
+      "summary_ja": null,
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "ticker": "TXN",
+      "title": "Here's Why Texas Instruments (TXN) Fell More Than Broader Market",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/heres-why-texas-instruments-txn-215002987.html",
+      "publisher": "Zacks",
+      "time": 1796248202,
+      "title_ja": null,
+      "summary_ja": null,
+      "tags": [
+        "semiconductor"
+      ]
+    },
+    {
+      "ticker": "CRM",
+      "title": "Salesforce stock falls sharply after Q4 revenue, profit guidance miss estimates",
+      "link": "https://finance.yahoo.com/markets/article/salesforce-stock-falls-sharply-after-q4-revenue-profit-guidance-miss-estimates-211629593.html",
+      "publisher": "Yahoo Finance",
+      "time": 1796246189,
+      "title_ja": null,
+      "summary_ja": null,
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "ticker": "QCOM",
+      "title": "Qualcomm vs. Taiwan Semiconductor Manufacturing: Which Chip Stock Is a Better Buy for 2027?",
+      "link": "https://www.fool.com/coverage/better-buy/2026/12/02/qualcomm-vs-taiwan-semiconductor-manufacturing-which-chip-stock-is-a-better-buy-for-2027/",
+      "publisher": "Motley Fool",
+      "time": 1796244602,
+      "title_ja": null,
+      "summary_ja": null,
+      "tags": [
+        "semiconductor"
+      ]
+    },
+    {
+      "ticker": "RKLB",
+      "title": "SpaceX Is Building “Something Truly Extraordinary” in Louisiana. That’s Another Long-Dated Bill for SpaceX",
+      "link": "https://www.tikr.com/blog/spacex-is-building-something-truly-extraordinary-in-louisiana-thats-another-long-dated-bill-for-spacex?ref=yahoofinance&tlnk=yf-261202-m9m74386",
+      "publisher": "TIKR",
+      "time": 1796244291,
       "title_ja": null,
       "summary_ja": null,
       "tags": [
@@ -550,15 +1540,347 @@
     },
     {
       "ticker": "ARM",
-      "title": "Intel’s Custom Chip Run Rate Tops $5B Under CEO Lip-Bu Tan — Now It’s Coming For Arm’s Server Chip Designs",
-      "link": "https://stocktwits.com/news-articles/markets/equity/intel-custom-chip-run-rate-5b-ceo-lip-bu-tan-arm-server-chip-designs/cN5T4nHR9YZ",
-      "publisher": "Stocktwits",
-      "time": 1796188330,
+      "title": "Top Stock Reports for Shell, Amgen & Wells Fargo",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/top-stock-reports-shell-amgen-202900013.html",
+      "publisher": "Zacks",
+      "time": 1796243340,
       "title_ja": null,
       "summary_ja": null,
       "tags": [
         "semiconductor",
         "ai"
+      ]
+    },
+    {
+      "ticker": "NOW",
+      "title": "Every Homebuyer Signs With DocuSign—Now Profit Is Set to Jump 222%",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/every-homebuyer-signs-docusign-now-201312155.html",
+      "publisher": "Investing.com",
+      "time": 1796242392,
+      "title_ja": null,
+      "summary_ja": null,
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "ticker": "AVAV",
+      "title": "AeroVironment Just Gained 15% in a Week. Is $100 the ‘Final Floor’ for AVAV Stock?",
+      "link": "https://247wallst.com/investing/2026/12/02/aerovironment-just-gained-15-in-a-week-is-100-the-final-floor-for-avav-stock/",
+      "publisher": "24/7 Wall St.",
+      "time": 1796237412,
+      "title_ja": null,
+      "summary_ja": null,
+      "tags": [
+        "physical_ai"
+      ]
+    },
+    {
+      "ticker": "COHR",
+      "title": "Is Seagate Stock At Risk After A Record Margin?",
+      "link": "https://www.trefis.com/stock/stx/articles/630565/is-seagate-stock-at-risk-after-a-record-margin/2026-12-02",
+      "publisher": "Trefis",
+      "time": 1796235672,
+      "title_ja": null,
+      "summary_ja": null,
+      "tags": [
+        "semiconductor",
+        "ai"
+      ]
+    },
+    {
+      "ticker": "TXN",
+      "title": "What Did Texas Instruments Do That Intel Did Not?",
+      "link": "https://www.trefis.com/stock/intc/articles/630626/what-did-texas-instruments-do-that-intel-did-not/2026-12-02",
+      "publisher": "Trefis",
+      "time": 1796233017,
+      "title_ja": null,
+      "summary_ja": null,
+      "tags": [
+        "semiconductor"
+      ]
+    },
+    {
+      "ticker": "COHR",
+      "title": "COHR Stock Down 36% in 6 Months: Is the Buying Opportunity Intact?",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/cohr-stock-down-36-6-171500959.html",
+      "publisher": "Zacks",
+      "time": 1796231700,
+      "title_ja": null,
+      "summary_ja": null,
+      "tags": [
+        "semiconductor",
+        "ai"
+      ]
+    },
+    {
+      "ticker": "ADI",
+      "title": "Analog Devices Stock Has One Thing Left To Prove",
+      "link": "https://www.trefis.com/stock/adi/articles/630585/analog-devices-stock-has-one-thing-left-to-prove/2026-12-02",
+      "publisher": "Trefis",
+      "time": 1796231166,
+      "title_ja": null,
+      "summary_ja": null,
+      "tags": [
+        "semiconductor"
+      ]
+    },
+    {
+      "ticker": "AVAV",
+      "title": "AeroVironment Wins $99.8M Air Force Space Contract — Here’s What Investors Need To Know",
+      "link": "https://stocktwits.com/news-articles/markets/equity/aero-vironment-wins-99-8-m-air-force-space-contract-here-s-what-investors-need-to-know/cN5T8QHR9pM",
+      "publisher": "Stocktwits",
+      "time": 1796230454,
+      "title_ja": null,
+      "summary_ja": null,
+      "tags": [
+        "physical_ai"
+      ]
+    },
+    {
+      "ticker": "LRCX",
+      "title": "Is Lam Research Stock Outperforming the Dow?",
+      "link": "https://www.barchart.com/story/news/9104295/is-lam-research-stock-outperforming-the-dow",
+      "publisher": "Barchart",
+      "time": 1796229962,
+      "title_ja": null,
+      "summary_ja": null,
+      "tags": [
+        "semiconductor"
+      ]
+    },
+    {
+      "ticker": "COHR",
+      "title": "Why Did Coherent Stock Move?",
+      "link": "https://www.trefis.com/stock/cohr/articles/630651/why-did-coherent-stock-move/2026-12-02",
+      "publisher": "Trefis",
+      "time": 1796229714,
+      "title_ja": null,
+      "summary_ja": null,
+      "tags": [
+        "semiconductor",
+        "ai"
+      ]
+    },
+    {
+      "ticker": "PTC",
+      "title": "What Did Autodesk's Quarter Change For Its Stock?",
+      "link": "https://www.trefis.com/stock/adsk/articles/630533/what-did-autodesk-s-quarter-change-for-its-stock/2026-12-02",
+      "publisher": "Trefis",
+      "time": 1796229183,
+      "title_ja": null,
+      "summary_ja": null,
+      "tags": [
+        "physical_ai",
+        "ai"
+      ]
+    },
+    {
+      "ticker": "ON",
+      "title": "What So-Young International (SY) Said on Its Q3 Earnings Call",
+      "link": "https://www.marketbeat.com/instant-alerts/transcript-what-so-young-international-sy-said-on-its-q3-earnings-call-2026-12-02/?utm_source=yahoofinance&utm_medium=yahoofinance",
+      "publisher": "MarketBeat",
+      "time": 1796228097,
+      "title_ja": null,
+      "summary_ja": null,
+      "tags": [
+        "semiconductor",
+        "physical_ai"
+      ]
+    },
+    {
+      "ticker": "ADI",
+      "title": "What Mattered Most In Analog Devices' Latest Quarter?",
+      "link": "https://www.trefis.com/stock/adi/articles/630545/what-mattered-most-in-analog-devices-latest-quarter/2026-12-02",
+      "publisher": "Trefis",
+      "time": 1796227779,
+      "title_ja": null,
+      "summary_ja": null,
+      "tags": [
+        "semiconductor"
+      ]
+    },
+    {
+      "ticker": "QCOM",
+      "title": "What Would It Take For Qualcomm Stock To Move Higher?",
+      "link": "https://www.trefis.com/stock/qcom/articles/630521/what-would-it-take-for-qualcomm-stock-to-move-higher-2/2026-12-02",
+      "publisher": "Trefis",
+      "time": 1796227010,
+      "title_ja": null,
+      "summary_ja": null,
+      "tags": [
+        "semiconductor"
+      ]
+    },
+    {
+      "ticker": "NOW",
+      "title": "ServiceNow CEO bought a deli at 16—and says he learned the ‘one rule’ about winning that still comes in handy running his $94 billion tech giant",
+      "link": "https://finance.yahoo.com/small-business/articles/servicenow-ceo-bought-deli-16-155342769.html",
+      "publisher": "Fortune",
+      "time": 1796226822,
+      "title_ja": null,
+      "summary_ja": null,
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "ticker": "COHR",
+      "title": "Applied Optoelectronics Falls 6% as Marvell’s Report Hits Optics and Networking Stocks; Coherent Drops 3%, Lumentum Slides 2%",
+      "link": "https://247wallst.com/investing/2026/12/02/applied-optoelectronics-falls-6-as-marvells-report-hits-optics-and-networking-stocks-coherent-drops-3-lumentum-slides-2/",
+      "publisher": "24/7 Wall St.",
+      "time": 1796226818,
+      "title_ja": null,
+      "summary_ja": null,
+      "tags": [
+        "semiconductor",
+        "ai"
+      ]
+    },
+    {
+      "ticker": "ON",
+      "title": "Why Is ON Semiconductor Corp. (ON) Down 0.3% Since Last Earnings Report?",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/why-semiconductor-corp-down-0-153015454.html",
+      "publisher": "Zacks",
+      "time": 1796225415,
+      "title_ja": null,
+      "summary_ja": null,
+      "tags": [
+        "semiconductor",
+        "physical_ai"
+      ]
+    },
+    {
+      "ticker": "KLAC",
+      "title": "KLA Corporation Stock: Is KLAC Outperforming the Technology Sector?",
+      "link": "https://www.barchart.com/story/news/9102678/kla-corporation-stock-is-klac-outperforming-the-technology-sector",
+      "publisher": "Barchart",
+      "time": 1796225210,
+      "title_ja": null,
+      "summary_ja": null,
+      "tags": [
+        "semiconductor"
+      ]
+    },
+    {
+      "ticker": "MCHP",
+      "title": "3 Defense Stocks Retail Investors Are Checking After Nvidia National Security Questions",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/3-defense-stocks-retail-investors-151512299.html",
+      "publisher": "Simply Wall St.",
+      "time": 1796224512,
+      "title_ja": null,
+      "summary_ja": null,
+      "tags": [
+        "semiconductor"
+      ]
+    },
+    {
+      "ticker": "ARM",
+      "title": "Arm’s Server Market Share Could Top 60%. Here’s What That Means for Investors",
+      "link": "https://247wallst.com/investing/2026/12/02/arms-server-market-share-could-top-60-heres-what-that-means-for-investors/",
+      "publisher": "24/7 Wall St.",
+      "time": 1796223867,
+      "title_ja": null,
+      "summary_ja": null,
+      "tags": [
+        "semiconductor",
+        "ai"
+      ]
+    },
+    {
+      "ticker": "AVAV",
+      "title": "Will RDW's Canadian Supplier Status Boost Its Military Drone Business?",
+      "link": "https://finance.yahoo.com/technology/articles/rdws-canadian-supplier-status-boost-143900163.html",
+      "publisher": "Zacks",
+      "time": 1796222340,
+      "title_ja": null,
+      "summary_ja": null,
+      "tags": [
+        "physical_ai"
+      ]
+    },
+    {
+      "ticker": "LRCX",
+      "title": "The Real AI Bottleneck Isn’t New Fabs—It’s ASML Slots Priced Into 2030",
+      "link": "https://247wallst.com/investing/2026/12/02/the-real-ai-bottleneck-isnt-new-fabs-its-asml-slots-priced-into-2030/",
+      "publisher": "24/7 Wall St.",
+      "time": 1796219134,
+      "title_ja": null,
+      "summary_ja": null,
+      "tags": [
+        "semiconductor"
+      ]
+    },
+    {
+      "ticker": "LRCX",
+      "title": "New buybacks will offer support to chip stocks: BofA",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/buybacks-offer-support-chip-stocks-130211077.html",
+      "publisher": "Investing.com",
+      "time": 1796216531,
+      "title_ja": null,
+      "summary_ja": null,
+      "tags": [
+        "semiconductor"
+      ]
+    },
+    {
+      "ticker": "SYM",
+      "title": "Symbotic Inc. (SYM) is Attracting Investor Attention: Here is What You Should Know",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/symbotic-inc-sym-attracting-investor-130002433.html",
+      "publisher": "Zacks",
+      "time": 1796216402,
+      "title_ja": null,
+      "summary_ja": null,
+      "tags": [
+        "physical_ai"
+      ]
+    },
+    {
+      "ticker": "SYM",
+      "title": "Can Serve Robotics' Chicago Expansion Broaden Its Delivery Reach?",
+      "link": "https://finance.yahoo.com/technology/ai/articles/serve-robotics-chicago-expansion-broaden-125100190.html",
+      "publisher": "Zacks",
+      "time": 1796215860,
+      "title_ja": null,
+      "summary_ja": null,
+      "tags": [
+        "physical_ai"
+      ]
+    },
+    {
+      "ticker": "ADI",
+      "title": "Texas Instruments Has Raised Its Dividend for 23 Straight Years Through Chip Booms and Busts",
+      "link": "https://247wallst.com/investing/2026/12/02/texas-instruments-has-raised-its-dividend-for-23-straight-years-through-chip-booms-and-busts/",
+      "publisher": "24/7 Wall St.",
+      "time": 1796215677,
+      "title_ja": null,
+      "summary_ja": null,
+      "tags": [
+        "semiconductor"
+      ]
+    },
+    {
+      "ticker": "MCHP",
+      "title": "Microchip Is Spinning Off Its AI Data Center Business. Here's What It Means for the Dividend.",
+      "link": "https://www.barchart.com/story/news/9094085/microchip-is-spinning-off-its-ai-data-center-business-here-s-what-it-means-for-the-dividend",
+      "publisher": "Barchart",
+      "time": 1796201866,
+      "title_ja": null,
+      "summary_ja": null,
+      "tags": [
+        "semiconductor"
+      ]
+    },
+    {
+      "ticker": "MPWR",
+      "title": "Navitas Soars 28% in a Week With Chip Stocks, but It’s Still Down 76% From Its June High",
+      "link": "https://www.tikr.com/blog/navitas-soars-28-in-a-week-with-chip-stocks-but-its-still-down-76-from-its-june-high?ref=yahoofinance&tlnk=yf-261202-pv5fg5gq",
+      "publisher": "TIKR",
+      "time": 1796193753,
+      "title_ja": null,
+      "summary_ja": null,
+      "tags": [
+        "semiconductor"
       ]
     },
     {
@@ -571,291 +1893,6 @@
       "summary_ja": null,
       "tags": [
         "physical_ai"
-      ]
-    },
-    {
-      "ticker": "ON",
-      "title": "ON Semiconductor (ON) Stock Looks Rich Based On Cash Flow",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/semiconductor-stock-looks-rich-based-043032340.html",
-      "publisher": "Simply Wall St.",
-      "time": 1796185832,
-      "title_ja": null,
-      "summary_ja": null,
-      "tags": [
-        "semiconductor",
-        "physical_ai"
-      ]
-    },
-    {
-      "ticker": "PLTR",
-      "title": "Palantir Technologies (PLTR) Signs First Multi Year AI Deal In Pharmaceutical Manufacturing",
-      "link": "https://finance.yahoo.com/technology/ai/articles/palantir-technologies-pltr-signs-first-042623418.html",
-      "publisher": "Simply Wall St.",
-      "time": 1796185583,
-      "title_ja": null,
-      "summary_ja": null,
-      "tags": [
-        "ai"
-      ]
-    },
-    {
-      "ticker": "LRCX",
-      "title": "Lam Research (LRCX) Generates Cash as Chipmaking Becomes More Complex",
-      "link": "https://finance.yahoo.com/technology/articles/lam-research-lrcx-generates-cash-035846893.html",
-      "publisher": "Insider Monkey",
-      "time": 1796183926,
-      "title_ja": null,
-      "summary_ja": null,
-      "tags": [
-        "semiconductor"
-      ]
-    },
-    {
-      "ticker": "ORCL",
-      "title": "Musk Eyes “8 to 10GW” at Starbase. Oracle Needs the Same Bloom Fuel Cells",
-      "link": "https://www.tikr.com/blog/musk-eyes-8-to-10gw-at-starbase-oracle-needs-the-same-bloom-fuel-cells?ref=yahoofinance&tlnk=yf-261202-qfj88gw6",
-      "publisher": "TIKR",
-      "time": 1796183396,
-      "title_ja": null,
-      "summary_ja": null,
-      "tags": [
-        "ai"
-      ]
-    },
-    {
-      "ticker": "MU",
-      "title": "220% Upside for Sandisk? Rosenblatt Thinks So, and Here’s How",
-      "link": "https://www.tikr.com/blog/220-upside-for-sandisk-rosenblatt-thinks-so-and-heres-how?ref=yahoofinance&tlnk=yf-261202-pm8pqhfg",
-      "publisher": "TIKR",
-      "time": 1796182496,
-      "title_ja": null,
-      "summary_ja": null,
-      "tags": [
-        "semiconductor",
-        "ai"
-      ]
-    },
-    {
-      "ticker": "TSLA",
-      "title": "Tesla, SpaceX, and Rocket Lab Stock: Only 1 Is a Buy to Me",
-      "link": "https://www.fool.com/investing/2026/12/01/tesla-spacex-and-rocket-lab-stock-only-1-is-a-buy-to-me/",
-      "publisher": "Motley Fool",
-      "time": 1796182382,
-      "title_ja": null,
-      "summary_ja": null,
-      "tags": [
-        "physical_ai",
-        "ai"
-      ]
-    },
-    {
-      "ticker": "CRDO",
-      "title": "Nasdaq, S&P 500 Futures Slip After Strong December Start, Markets Watch Huang’s Congress Testimony: BRK.B, CRDO, NLST, BB Stocks In Focus",
-      "link": "https://stocktwits.com/news-articles/markets/equity/nasdaq-s-and-p-500-futures-slip-after-strong-december-start-markets-watch-huang-s-congress-testimony-brk-b-crdo-nlst-bb-stocks-in-focus/cN5TPDIR9Yi",
-      "publisher": "Stocktwits",
-      "time": 1796182182,
-      "title_ja": null,
-      "summary_ja": null,
-      "tags": [
-        "semiconductor",
-        "ai"
-      ]
-    },
-    {
-      "ticker": "ON",
-      "title": "Why Did ON Semiconductor (ON) Shares Climb Today?",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/why-did-semiconductor-shares-climb-031408775.html",
-      "publisher": "Simply Wall St.",
-      "time": 1796181248,
-      "title_ja": null,
-      "summary_ja": null,
-      "tags": [
-        "semiconductor",
-        "physical_ai"
-      ]
-    },
-    {
-      "ticker": "MU",
-      "title": "MU, SNDK, SKHY Start December Hot — Micron Inks Deals Past 2031, Says Even Minimum Prices Can Beat Past Margin Highs",
-      "link": "https://stocktwits.com/news-articles/markets/equity/mu-sndk-skhy-micron-deals-2031-minimum-prices-beat-margin-highs/cN5TPWKR9Yh",
-      "publisher": "Stocktwits",
-      "time": 1796181037,
-      "title_ja": null,
-      "summary_ja": null,
-      "tags": [
-        "semiconductor",
-        "ai"
-      ]
-    },
-    {
-      "ticker": "MDB",
-      "title": "MDB Stock Drops Despite Q3 Beat: Retail Buys The Dip As MongoDB CEO Lists 3 Growth Priorities",
-      "link": "https://stocktwits.com/news-articles/markets/equity/mdb-stock-drops-despite-q3-beat-retail-buys-the-dip-as-mongo-db-ceo-lists-3-growth-priorities/cN5TcwtR9YW",
-      "publisher": "Stocktwits",
-      "time": 1796179949,
-      "title_ja": null,
-      "summary_ja": null,
-      "tags": [
-        "ai"
-      ]
-    },
-    {
-      "ticker": "ORCL",
-      "title": "Bloom Energy (BE) Is Suddenly Taking Wall Street by Storm. Here’s What’s Happening",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/bloom-energy-suddenly-taking-wall-022032410.html",
-      "publisher": "Insider Monkey",
-      "time": 1796178032,
-      "title_ja": null,
-      "summary_ja": null,
-      "tags": [
-        "ai"
-      ]
-    },
-    {
-      "ticker": "QCOM",
-      "title": "Qualcomm Holds 2027 Forecast as Data Center Demand Outpaces Supply",
-      "link": "https://www.marketbeat.com/instant-alerts/event-qualcomm-holds-2027-forecast-as-data-center-demand-outpaces-supply-2026-12-01/?utm_source=yahoofinance&utm_medium=yahoofinance",
-      "publisher": "MarketBeat",
-      "time": 1796177525,
-      "title_ja": null,
-      "summary_ja": null,
-      "tags": [
-        "semiconductor"
-      ]
-    },
-    {
-      "ticker": "ON",
-      "title": "ON Semi Stock What Changed After Two EV System Partnerships",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/semi-stock-changed-two-ev-021154654.html",
-      "publisher": "Simply Wall St.",
-      "time": 1796177514,
-      "title_ja": null,
-      "summary_ja": null,
-      "tags": [
-        "semiconductor",
-        "physical_ai"
-      ]
-    },
-    {
-      "ticker": "RKLB",
-      "title": "RKLB Stock Slips Overnight: Rocket Lab CFO Files To Sell $7.6M In Shares — Traders Weigh Upside Against SpaceX",
-      "link": "https://stocktwits.com/news-articles/markets/equity/rklb-stock-rocketlab-cfo-sell-shares-traders-weigh-upside-against-spacex/cN5TRWGR9Yf",
-      "publisher": "Stocktwits",
-      "time": 1796176592,
-      "title_ja": null,
-      "summary_ja": null,
-      "tags": [
-        "physical_ai"
-      ]
-    },
-    {
-      "ticker": "ORCL",
-      "title": "Nasdaq, S&P futures fall as Nvidia retreats after Huang appears before lawmakers",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-steady-wall-014028920.html",
-      "publisher": "Investing.com",
-      "time": 1796175628,
-      "title_ja": null,
-      "summary_ja": null,
-      "tags": [
-        "ai"
-      ]
-    },
-    {
-      "ticker": "AMAT",
-      "title": "Freedom Broker Cut Its Applied Materials Target to $490 After a Beat. It Still Sees 47% Upside",
-      "link": "https://www.tikr.com/blog/freedom-broker-cut-its-applied-materials-target-to-490-after-a-beat-it-still-sees-47-upside?ref=yahoofinance&tlnk=yf-261201-4qw89m64",
-      "publisher": "TIKR",
-      "time": 1796175325,
-      "title_ja": null,
-      "summary_ja": null,
-      "tags": [
-        "semiconductor"
-      ]
-    },
-    {
-      "ticker": "CRDO",
-      "title": "Credo Technology Group Q2 Earnings Call Highlights",
-      "link": "https://www.marketbeat.com/instant-alerts/transcript-credo-technology-group-q2-earnings-call-highlights-2026-12-01/?utm_source=yahoofinance&utm_medium=yahoofinance",
-      "publisher": "MarketBeat",
-      "time": 1796174041,
-      "title_ja": null,
-      "summary_ja": null,
-      "tags": [
-        "semiconductor",
-        "ai"
-      ]
-    },
-    {
-      "ticker": "MDB",
-      "title": "What MongoDB (MDB) Said on Its Q3 Earnings Call",
-      "link": "https://www.marketbeat.com/instant-alerts/transcript-what-mongodb-mdb-said-on-its-q3-earnings-call-2026-12-01/?utm_source=yahoofinance&utm_medium=yahoofinance",
-      "publisher": "MarketBeat",
-      "time": 1796174041,
-      "title_ja": null,
-      "summary_ja": null,
-      "tags": [
-        "ai"
-      ]
-    },
-    {
-      "ticker": "MSFT",
-      "title": "Microsoft CEO Satya Nadella honors Warren Buffett",
-      "link": "https://finance.yahoo.com/technology/article/microsoft-ceo-satya-nadella-honors-warren-buffett-004356832.html",
-      "publisher": "Yahoo Finance",
-      "time": 1796172236,
-      "title_ja": null,
-      "summary_ja": null,
-      "tags": [
-        "ai"
-      ]
-    },
-    {
-      "ticker": "AMAT",
-      "title": "Nvidia Says Micron Will Put Over $250 Billion Into U.S. Memory Manufacturing. That Competes With Its Buyback",
-      "link": "https://www.tikr.com/blog/nvidia-says-micron-will-put-over-250-billion-into-u-s-memory-manufacturing-that-competes-with-its-buyback?ref=yahoofinance&tlnk=yf-261201-vj5cp5jg",
-      "publisher": "TIKR",
-      "time": 1796172049,
-      "title_ja": null,
-      "summary_ja": null,
-      "tags": [
-        "semiconductor"
-      ]
-    },
-    {
-      "ticker": "ORCL",
-      "title": "J.P. Morgan’s AI Playbook for 2027: 5 Stocks to Watch and Why",
-      "link": "https://finance.yahoo.com/technology/ai/articles/j-p-morgan-ai-playbook-002237763.html",
-      "publisher": "Insider Monkey",
-      "time": 1796170957,
-      "title_ja": null,
-      "summary_ja": null,
-      "tags": [
-        "ai"
-      ]
-    },
-    {
-      "ticker": "TSM",
-      "title": "Morgan Stanley’s Mike Wilson: “The Next Leg of the Bull Market Is Beginning.” Broadcom, Not Nvidia, Leads It",
-      "link": "https://www.tikr.com/blog/morgan-stanleys-mike-wilson-the-next-leg-of-the-bull-market-is-beginning-broadcom-not-nvidia-leads-it?ref=yahoofinance&tlnk=yf-261201-32358888",
-      "publisher": "TIKR",
-      "time": 1796168746,
-      "title_ja": null,
-      "summary_ja": null,
-      "tags": [
-        "semiconductor"
-      ]
-    },
-    {
-      "ticker": "CRDO",
-      "title": "Credo Technology Group Holding Ltd (CRDO) (Q2 2027) Earnings Call Highlights: Record $540 ...",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/credo-technology-group-holding-ltd-232040739.html",
-      "publisher": "GuruFocus.com",
-      "time": 1796167240,
-      "title_ja": null,
-      "summary_ja": null,
-      "tags": [
-        "semiconductor",
-        "ai"
       ]
     },
     {
@@ -872,295 +1909,7 @@
       ]
     },
     {
-      "ticker": "SMCI",
-      "title": "3 Affordable AI Stocks to Consider if the Tech Rebound Continues: SMCI, TDC, DBX",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/3-affordable-ai-stocks-consider-230800441.html",
-      "publisher": "Zacks",
-      "time": 1796166480,
-      "title_ja": null,
-      "summary_ja": null,
-      "tags": [
-        "semiconductor",
-        "ai"
-      ]
-    },
-    {
-      "ticker": "NVDA",
-      "title": "Nvidia wants to shake up its board. Replacing Jensen Huang's inner circle won't be easy.",
-      "link": "https://finance.yahoo.com/markets/article/nvidia-wants-to-shake-up-its-board-replacing-jensen-huangs-inner-circle-wont-be-easy-230000375.html",
-      "publisher": "Yahoo Finance",
-      "time": 1796166000,
-      "title_ja": null,
-      "summary_ja": null,
-      "tags": [
-        "semiconductor",
-        "ai",
-        "physical_ai"
-      ]
-    },
-    {
-      "ticker": "CRM",
-      "title": "Earnings Calendar and Analysis for This Week",
-      "link": "https://www.kiplinger.com/investing/stocks/17494/next-week-earnings-calendar-stocks",
-      "publisher": "Kiplinger",
-      "time": 1796163988,
-      "title_ja": null,
-      "summary_ja": null,
-      "tags": [
-        "ai"
-      ]
-    },
-    {
-      "ticker": "NVDA",
-      "title": "Nvidia is playing nice with Washington: Microsoft shows the risk",
-      "link": "https://finance.yahoo.com/video/nvidia-is-playing-nice-with-washington-microsoft-shows-the-risk-222250211.html",
-      "publisher": "Yahoo Finance Video",
-      "time": 1796163770,
-      "title_ja": null,
-      "summary_ja": null,
-      "tags": [
-        "semiconductor",
-        "ai",
-        "physical_ai"
-      ]
-    },
-    {
-      "ticker": "AVAV",
-      "title": "AeroVironment (AVAV) Beats Stock Market Upswing: What Investors Need to Know",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/aerovironment-avav-beats-stock-market-221502659.html",
-      "publisher": "Zacks",
-      "time": 1796163302,
-      "title_ja": null,
-      "summary_ja": null,
-      "tags": [
-        "physical_ai"
-      ]
-    },
-    {
-      "ticker": "ON",
-      "title": "What Do ON Semiconductor (ON) Deals In Electrified Vehicles Mean For Its Stock?",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/semiconductor-deals-electrified-vehicles-mean-221038511.html",
-      "publisher": "Simply Wall St.",
-      "time": 1796163038,
-      "title_ja": null,
-      "summary_ja": null,
-      "tags": [
-        "semiconductor",
-        "physical_ai"
-      ]
-    },
-    {
-      "ticker": "NVDA",
-      "title": "Nvidia can't have it both ways: Fmr. Trump official weighs in on Jensen Huang hearing",
-      "link": "https://finance.yahoo.com/video/nvidia-cant-have-it-both-ways-fmr-trump-official-weighs-in-on-jensen-huang-hearing-220826795.html",
-      "publisher": "Yahoo Finance Video",
-      "time": 1796162906,
-      "title_ja": null,
-      "summary_ja": null,
-      "tags": [
-        "semiconductor",
-        "ai",
-        "physical_ai"
-      ]
-    },
-    {
-      "ticker": "ISRG",
-      "title": "2 Beaten-Down Stocks to Buy in December and Hold for 10 Years",
-      "link": "https://www.fool.com/investing/2026/12/01/2-beaten-down-stocks-to-buy-in-december-and-hold-for-10-years/",
-      "publisher": "Motley Fool",
-      "time": 1796162701,
-      "title_ja": null,
-      "summary_ja": null,
-      "tags": [
-        "physical_ai"
-      ]
-    },
-    {
-      "ticker": "NOW",
-      "title": "Okta’s 139% Stock Surge Left Zero Room for Less Than Outstanding Results",
-      "link": "https://www.barrons.com/articles/okta-earnings-stock-price-fbecfb27?siteid=yhoof2&yptr=yahoo",
-      "publisher": "Barrons.com",
-      "time": 1796161860,
-      "title_ja": null,
-      "summary_ja": null,
-      "tags": [
-        "ai"
-      ]
-    },
-    {
-      "ticker": "CRM",
-      "title": "How Decagon maintains its competitive edge over larger AI builders",
-      "link": "https://finance.yahoo.com/video/how-decagon-maintains-its-competitive-edge-over-larger-ai-builders-214657124.html",
-      "publisher": "Yahoo Finance Video",
-      "time": 1796161617,
-      "title_ja": null,
-      "summary_ja": null,
-      "tags": [
-        "ai"
-      ]
-    },
-    {
-      "ticker": "AMZN",
-      "title": "Amazon AWS CEO on AI chips: 'We can't keep them on the shelf'",
-      "link": "https://finance.yahoo.com/technology/article/amazon-aws-ceo-on-ai-chips-we-cant-keep-them-on-the-shelf-214632582.html",
-      "publisher": "Yahoo Finance",
-      "time": 1796161592,
-      "title_ja": null,
-      "summary_ja": null,
-      "tags": [
-        "ai"
-      ]
-    },
-    {
-      "ticker": "ARM",
-      "title": "AMD’s AI Growth Could Outrun Wall Street’s Forecasts",
-      "link": "https://finance.yahoo.com/technology/ai/articles/amd-ai-growth-could-outrun-214600050.html",
-      "publisher": "TipRanks",
-      "time": 1796161560,
-      "title_ja": null,
-      "summary_ja": null,
-      "tags": [
-        "semiconductor",
-        "ai"
-      ]
-    },
-    {
-      "ticker": "ASML",
-      "title": "Apple vs. ASML Holding: Apple Generates More Than 10 Times ASML's Revenue. But Which Tech Giant Is Growing Faster?",
-      "link": "https://www.fool.com/coverage/charts/2026/12/01/apple-vs-asml-holding-apple-generates-more-than-10-times-asml-s-revenue-but-which-tech-giant-is-growing-faster/",
-      "publisher": "Motley Fool",
-      "time": 1796161554,
-      "title_ja": null,
-      "summary_ja": null,
-      "tags": [
-        "semiconductor"
-      ]
-    },
-    {
-      "ticker": "MSFT",
-      "title": "Is Jensen Huang Nvidia's biggest risk?",
-      "link": "https://finance.yahoo.com/video/is-jensen-huang-nvidias-biggest-risk-214435983.html",
-      "publisher": "Yahoo Finance Video",
-      "time": 1796161475,
-      "title_ja": null,
-      "summary_ja": null,
-      "tags": [
-        "ai"
-      ]
-    },
-    {
-      "ticker": "MDB",
-      "title": "MongoDB sinks 11% as earnings underwhelm expectations",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/mongodb-shares-trade-lower-despite-214417333.html",
-      "publisher": "Investing.com",
-      "time": 1796161457,
-      "title_ja": null,
-      "summary_ja": null,
-      "tags": [
-        "ai"
-      ]
-    },
-    {
-      "ticker": "ASML",
-      "title": "Gavin Baker Floated a Day When “Micron Just Goes Private.” Here’s the Math at 3.9x Earnings",
-      "link": "https://www.tikr.com/blog/gavin-baker-floated-a-day-when-micron-just-goes-private-heres-the-math-at-3-6x-earnings?ref=yahoofinance&tlnk=yf-261201-ppvfrvvw",
-      "publisher": "TIKR",
-      "time": 1796160922,
-      "title_ja": null,
-      "summary_ja": null,
-      "tags": [
-        "semiconductor"
-      ]
-    },
-    {
-      "ticker": "MRVL",
-      "title": "Marvell stock tumbles as Q3 results narrowly top estimates",
-      "link": "https://finance.yahoo.com/markets/stocks/article/marvell-stock-tumbles-as-q3-results-narrowly-top-estimates-212417597.html",
-      "publisher": "Yahoo Finance",
-      "time": 1796160257,
-      "title_ja": null,
-      "summary_ja": null,
-      "tags": [
-        "semiconductor",
-        "ai"
-      ]
-    },
-    {
-      "ticker": "TSM",
-      "title": "Opinion: SemiAnalysis Sees a Shorter Chip Downturn After the “Worst Start” Since 1994. Nvidia Is the Test",
-      "link": "https://www.tikr.com/blog/prediction-semianalysis-sees-a-shorter-chip-downturn-after-the-worst-start-since-1994-nvidia-is-the-test?ref=yahoofinance&tlnk=yf-261201-42jp9fpq",
-      "publisher": "TIKR",
-      "time": 1796160032,
-      "title_ja": null,
-      "summary_ja": null,
-      "tags": [
-        "semiconductor"
-      ]
-    },
-    {
-      "ticker": "TXN",
-      "title": "If You'd Invested $5,000 in SCHD 10 Years Ago, Here's What You'd Have in Passive Income",
-      "link": "https://www.fool.com/investing/2026/12/01/if-you-d-invested-usd5-000-in-schd-10-years-ago-here-s-what-you-d-have-in-passive-income/",
-      "publisher": "Motley Fool",
-      "time": 1796159881,
-      "title_ja": null,
-      "summary_ja": null,
-      "tags": [
-        "semiconductor"
-      ]
-    },
-    {
-      "ticker": "TSM",
-      "title": "Ramp Data Suggests “Jevon’s Paradox Broke for AI.” That’s a Problem for Anthropic",
-      "link": "https://www.tikr.com/blog/ramp-data-suggests-jevons-paradox-broke-for-ai-thats-a-problem-for-anthropic?ref=yahoofinance&tlnk=yf-261201-374cv86j",
-      "publisher": "TIKR",
-      "time": 1796159594,
-      "title_ja": null,
-      "summary_ja": null,
-      "tags": [
-        "semiconductor"
-      ]
-    },
-    {
-      "ticker": "AMAT",
-      "title": "David Tepper and 8 Other Big Funds Bought Lam Research Last Quarter. Stanley Druckenmiller and 23 Others Sold. Who’s Right?",
-      "link": "https://www.tikr.com/blog/david-tepper-and-8-other-big-funds-bought-lam-research-last-quarter-stanley-druckenmiller-and-23-others-sold-whos-right?ref=yahoofinance&tlnk=yf-261201-jhr53rrq",
-      "publisher": "TIKR",
-      "time": 1796159456,
-      "title_ja": null,
-      "summary_ja": null,
-      "tags": [
-        "semiconductor"
-      ]
-    },
-    {
-      "ticker": "TSLA",
-      "title": "Tesla stock closes at a 5-month high, fueled by SpaceX merger talk",
-      "link": "https://finance.yahoo.com/markets/stocks/article/tesla-stock-closes-at-a-5-month-high-fueled-by-spacex-merger-talk-213246037.html",
-      "publisher": "Yahoo Finance",
-      "time": 1796159448,
-      "title_ja": null,
-      "summary_ja": null,
-      "tags": [
-        "physical_ai",
-        "ai"
-      ]
-    },
-    {
-      "ticker": "SMCI",
-      "title": "Nvidia’s Next Risk Is a “Second Shock,” Not the SEC Probe. Super Micro Shows Why",
-      "link": "https://www.tikr.com/blog/nvidias-next-risk-is-a-second-shock-not-the-sec-probe-super-micro-shows-why?ref=yahoofinance&tlnk=yf-261201-3jj6grpj",
-      "publisher": "TIKR",
-      "time": 1796159418,
-      "title_ja": null,
-      "summary_ja": null,
-      "tags": [
-        "semiconductor",
-        "ai"
-      ]
-    },
-    {
-      "ticker": "AMAT",
+      "ticker": "NXPI",
       "title": "Bernstein Names Its Top Chip Stocks After 37% Semiconductor Sell-Off",
       "link": "https://finance.yahoo.com/markets/stocks/articles/bernstein-names-top-chip-stocks-204918254.html",
       "publisher": "TipRanks",
@@ -1168,24 +1917,12 @@
       "title_ja": null,
       "summary_ja": null,
       "tags": [
-        "semiconductor"
-      ]
-    },
-    {
-      "ticker": "AVGO",
-      "title": "Nvidia, Broadcom lead $500B rally as chips get their best start to December in nearly 30 years",
-      "link": "https://finance.yahoo.com/markets/article/nvidia-broadcom-lead-500b-rally-as-chips-get-their-best-start-to-december-in-nearly-30-years-211320709.html",
-      "publisher": "Yahoo Finance",
-      "time": 1796156626,
-      "title_ja": null,
-      "summary_ja": null,
-      "tags": [
         "semiconductor",
-        "ai"
+        "physical_ai"
       ]
     },
     {
-      "ticker": "LRCX",
+      "ticker": "ADI",
       "title": "Top Research Reports for Chevron, Lam Research & BlackRock",
       "link": "https://finance.yahoo.com/markets/stocks/articles/top-research-reports-chevron-lam-201800551.html",
       "publisher": "Zacks",
@@ -1197,164 +1934,7 @@
       ]
     },
     {
-      "ticker": "LRCX",
-      "title": "Morgan Stanley’s Mike Wilson Says the Stock Market Correction Is Over",
-      "link": "https://247wallst.com/investing/2026/12/01/morgan-stanleys-mike-wilson-says-the-stock-market-correction-is-over/",
-      "publisher": "24/7 Wall St.",
-      "time": 1796155337,
-      "title_ja": null,
-      "summary_ja": null,
-      "tags": [
-        "semiconductor"
-      ]
-    },
-    {
-      "ticker": "META",
-      "title": "Meta beats OpenAI to market with $299 Muse Charm AI gadget",
-      "link": "https://finance.yahoo.com/technology/article/meta-beats-openai-to-market-with-299-muse-charm-ai-gadget-194649178.html",
-      "publisher": "Yahoo Finance",
-      "time": 1796154409,
-      "title_ja": null,
-      "summary_ja": null,
-      "tags": [
-        "ai"
-      ]
-    },
-    {
-      "ticker": "SNOW",
-      "title": "Time to Buy Salesforce or Snowflake Stock Ahead of Q3 Earnings?",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/time-buy-salesforce-snowflake-stock-194200844.html",
-      "publisher": "Zacks",
-      "time": 1796154120,
-      "title_ja": null,
-      "summary_ja": null,
-      "tags": [
-        "ai"
-      ]
-    },
-    {
-      "ticker": "RKLB",
-      "title": "What Just Happened To Rocket Lab Stock?",
-      "link": "https://www.trefis.com/stock/rklb/articles/630116/what-just-happened-to-rocket-lab-stock/2026-12-01",
-      "publisher": "Trefis",
-      "time": 1796152394,
-      "title_ja": null,
-      "summary_ja": null,
-      "tags": [
-        "physical_ai"
-      ]
-    },
-    {
-      "ticker": "QCOM",
-      "title": "What Is Driving Micron Stock?",
-      "link": "https://www.trefis.com/stock/mu/articles/630197/what-is-driving-micron-stock/2026-12-01",
-      "publisher": "Trefis",
-      "time": 1796152269,
-      "title_ja": null,
-      "summary_ja": null,
-      "tags": [
-        "semiconductor"
-      ]
-    },
-    {
-      "ticker": "NET",
-      "title": "Why Quantum Stocks Aren’t Sweating Anthropic’s Encryption Breakthrough",
-      "link": "https://www.barrons.com/articles/quantum-stocks-anthropic-encryption-87dab1bd?siteid=yhoof2&yptr=yahoo",
-      "publisher": "Barrons.com",
-      "time": 1796151600,
-      "title_ja": null,
-      "summary_ja": null,
-      "tags": [
-        "ai"
-      ]
-    },
-    {
-      "ticker": "SNOW",
-      "title": "Snowflake Stocks Rise 3.73% Ahead of Q3 Report Guided at 37% Growth",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/snowflake-stocks-rise-3-73-185030944.html",
-      "publisher": "GuruFocus.com",
-      "time": 1796151030,
-      "title_ja": null,
-      "summary_ja": null,
-      "tags": [
-        "ai"
-      ]
-    },
-    {
-      "ticker": "ADI",
-      "title": "Is Analog Devices Stock Waiting On One Answer?",
-      "link": "https://www.trefis.com/stock/adi/articles/630175/is-analog-devices-stock-waiting-on-one-answer/2026-12-01",
-      "publisher": "Trefis",
-      "time": 1796150889,
-      "title_ja": null,
-      "summary_ja": null,
-      "tags": [
-        "semiconductor"
-      ]
-    },
-    {
-      "ticker": "NOW",
-      "title": "ServiceNow, Amazon Expand AI Agent Monitoring Partnership",
-      "link": "https://finance.yahoo.com/technology/ai/articles/servicenow-amazon-expand-ai-agent-183712772.html",
-      "publisher": "GuruFocus.com",
-      "time": 1796150232,
-      "title_ja": null,
-      "summary_ja": null,
-      "tags": [
-        "ai"
-      ]
-    },
-    {
-      "ticker": "QCOM",
-      "title": "Sonatus partners with Qualcomm on in-vehicle AI for Snapdragon",
-      "link": "https://www.just-auto.com/news/sonatus-partners-qualcomm-in-vehicle-ai/",
-      "publisher": "Just Auto",
-      "time": 1796150057,
-      "title_ja": null,
-      "summary_ja": null,
-      "tags": [
-        "semiconductor"
-      ]
-    },
-    {
-      "ticker": "ALAB",
-      "title": "Astera Labs vs. Marvell Technology: Which Technology Stock Is a Better Buy for 2027?",
-      "link": "https://www.fool.com/coverage/better-buy/2026/12/01/astera-labs-vs-marvell-technology-which-technology-stock-is-a-better-buy-for-2027/",
-      "publisher": "Motley Fool",
-      "time": 1796149802,
-      "title_ja": null,
-      "summary_ja": null,
-      "tags": [
-        "semiconductor",
-        "ai"
-      ]
-    },
-    {
-      "ticker": "SNOW",
-      "title": "Why Is Snowflake Stock Going Up?",
-      "link": "https://www.trefis.com/stock/snow/articles/630199/why-is-snowflake-stock-going-up-2/2026-12-01",
-      "publisher": "Trefis",
-      "time": 1796148729,
-      "title_ja": null,
-      "summary_ja": null,
-      "tags": [
-        "ai"
-      ]
-    },
-    {
-      "ticker": "NOW",
-      "title": "ServiceNow (NOW) Integrates Pay Transparency Compliance Into HR Workflows",
-      "link": "https://finance.yahoo.com/technology/articles/servicenow-now-integrates-pay-transparency-180724212.html",
-      "publisher": "Simply Wall St.",
-      "time": 1796148444,
-      "title_ja": null,
-      "summary_ja": null,
-      "tags": [
-        "ai"
-      ]
-    },
-    {
-      "ticker": "TXN",
+      "ticker": "NXPI",
       "title": "Is Analog Devices Still Worth Owning After Its Drop?",
       "link": "https://www.trefis.com/stock/adi/articles/629717/is-analog-devices-still-worth-owning-after-its-drop/2026-12-01",
       "publisher": "Trefis",
@@ -1362,31 +1942,8 @@
       "title_ja": null,
       "summary_ja": null,
       "tags": [
-        "semiconductor"
-      ]
-    },
-    {
-      "ticker": "TXN",
-      "title": "Should Analog Devices Stock's Drop After Earnings Worry You?",
-      "link": "https://www.trefis.com/stock/adi/articles/630161/should-analog-devices-stock-s-drop-after-earnings-worry-you/2026-12-01",
-      "publisher": "Trefis",
-      "time": 1796147052,
-      "title_ja": null,
-      "summary_ja": null,
-      "tags": [
-        "semiconductor"
-      ]
-    },
-    {
-      "ticker": "SNOW",
-      "title": "9 Big Funds Sold Snowflake Last Quarter. Should You Follow Them Before Earnings?",
-      "link": "https://www.tikr.com/blog/9-big-funds-sold-snowflake-last-quarter-should-you-follow-them-before-earnings?ref=yahoofinance&tlnk=yf-261201-c64gmqmc",
-      "publisher": "TIKR",
-      "time": 1796146817,
-      "title_ja": null,
-      "summary_ja": null,
-      "tags": [
-        "ai"
+        "semiconductor",
+        "physical_ai"
       ]
     },
     {
@@ -1403,68 +1960,6 @@
       ]
     },
     {
-      "ticker": "SMCI",
-      "title": "Should You Sell Cheap Super Micro Stock Now?",
-      "link": "https://www.trefis.com/stock/smci/articles/630143/should-you-sell-cheap-super-micro-stock-now/2026-12-01",
-      "publisher": "Trefis",
-      "time": 1796146388,
-      "title_ja": null,
-      "summary_ja": null,
-      "tags": [
-        "semiconductor",
-        "ai"
-      ]
-    },
-    {
-      "ticker": "SMCI",
-      "title": "Super Micro Stock Jumps on Major AI Expansion as Revenue Nears $20 Billion",
-      "link": "https://finance.yahoo.com/technology/ai/articles/super-micro-stock-jumps-major-171836356.html",
-      "publisher": "GuruFocus.com",
-      "time": 1796145516,
-      "title_ja": null,
-      "summary_ja": null,
-      "tags": [
-        "semiconductor",
-        "ai"
-      ]
-    },
-    {
-      "ticker": "NET",
-      "title": "What Moved Cloudflare Stock?",
-      "link": "https://www.trefis.com/stock/net/articles/630115/what-moved-cloudflare-stock/2026-12-01",
-      "publisher": "Trefis",
-      "time": 1796144994,
-      "title_ja": null,
-      "summary_ja": null,
-      "tags": [
-        "ai"
-      ]
-    },
-    {
-      "ticker": "NOW",
-      "title": "63% Upside for Palantir? Bernstein Thinks So, and Here’s How",
-      "link": "https://www.tikr.com/blog/63-upside-for-palantir-bernstein-thinks-so-and-heres-how?ref=yahoofinance&tlnk=yf-261201-44g5w7pv",
-      "publisher": "TIKR",
-      "time": 1796144822,
-      "title_ja": null,
-      "summary_ja": null,
-      "tags": [
-        "ai"
-      ]
-    },
-    {
-      "ticker": "TXN",
-      "title": "4 Debt-Free Tech Stocks Paying Reliable Passive Income Right Now",
-      "link": "https://247wallst.com/investing/2026/12/01/4-debt-free-tech-stocks-paying-reliable-passive-income-right-now/",
-      "publisher": "24/7 Wall St.",
-      "time": 1796142433,
-      "title_ja": null,
-      "summary_ja": null,
-      "tags": [
-        "semiconductor"
-      ]
-    },
-    {
       "ticker": "SYM",
       "title": "Will SYMBOTIC INC (SYM) Gain on Rising Earnings Estimates?",
       "link": "https://finance.yahoo.com/markets/stocks/articles/symbotic-inc-sym-gain-rising-162002711.html",
@@ -1473,43 +1968,6 @@
       "title_ja": null,
       "summary_ja": null,
       "tags": [
-        "physical_ai"
-      ]
-    },
-    {
-      "ticker": "MPWR",
-      "title": "Is Monolithic Power Stock Too Dependent On One Big Bet?",
-      "link": "https://www.trefis.com/stock/mpwr/articles/630102/is-monolithic-power-stock-too-dependent-on-one-big-bet/2026-12-01",
-      "publisher": "Trefis",
-      "time": 1796141968,
-      "title_ja": null,
-      "summary_ja": null,
-      "tags": [
-        "semiconductor"
-      ]
-    },
-    {
-      "ticker": "RKLB",
-      "title": "Rocket Lab’s $3.57 Billion Opportunity Could Make 2027 a Defining Year for Investors",
-      "link": "https://247wallst.com/investing/2026/12/01/rocket-labs-3-57-billion-opportunity-could-make-2027-a-defining-year-for-investors/",
-      "publisher": "24/7 Wall St.",
-      "time": 1796141071,
-      "title_ja": null,
-      "summary_ja": null,
-      "tags": [
-        "physical_ai"
-      ]
-    },
-    {
-      "ticker": "NXPI",
-      "title": "NXP Vs Micron: Which Stock Is The Better Buy?",
-      "link": "https://www.trefis.com/stock/nxpi/articles/630097/nxp-vs-micron-which-stock-is-the-better-buy/2026-12-01",
-      "publisher": "Trefis",
-      "time": 1796140568,
-      "title_ja": null,
-      "summary_ja": null,
-      "tags": [
-        "semiconductor",
         "physical_ai"
       ]
     },
@@ -1538,55 +1996,6 @@
       ]
     },
     {
-      "ticker": "ISRG",
-      "title": "What Is The Market Seeing In Intuitive Surgical Stock?",
-      "link": "https://www.trefis.com/stock/isrg/articles/630051/what-is-the-market-seeing-in-intuitive-surgical-stock/2026-12-01",
-      "publisher": "Trefis",
-      "time": 1796136689,
-      "title_ja": null,
-      "summary_ja": null,
-      "tags": [
-        "physical_ai"
-      ]
-    },
-    {
-      "ticker": "DDOG",
-      "title": "Datadog vs. ServiceNow: Which Technology Stock Is a Better Buy for 2027?",
-      "link": "https://www.fool.com/coverage/better-buy/2026/12/01/datadog-vs-servicenow-which-technology-stock-is-a-better-buy-for-2027/",
-      "publisher": "Motley Fool",
-      "time": 1796136002,
-      "title_ja": null,
-      "summary_ja": null,
-      "tags": [
-        "ai"
-      ]
-    },
-    {
-      "ticker": "ISRG",
-      "title": "HealthEquity Broadens Benefits Offering With New GLP-1 HRA Solution",
-      "link": "https://finance.yahoo.com/healthcare/articles/healthequity-broadens-benefits-offering-glp-141200554.html",
-      "publisher": "Zacks",
-      "time": 1796134320,
-      "title_ja": null,
-      "summary_ja": null,
-      "tags": [
-        "physical_ai"
-      ]
-    },
-    {
-      "ticker": "COHR",
-      "title": "AXTI Ramps Up InP Capacity: Can It Fuel Sustained Revenue Growth?",
-      "link": "https://finance.yahoo.com/technology/articles/axti-ramps-inp-capacity-fuel-140600998.html",
-      "publisher": "Zacks",
-      "time": 1796133960,
-      "title_ja": null,
-      "summary_ja": null,
-      "tags": [
-        "semiconductor",
-        "ai"
-      ]
-    },
-    {
       "ticker": "SERV",
       "title": "Will NVIDIA DRIVE Integration Boost Serve Robotics' Autonomy Push?",
       "link": "https://finance.yahoo.com/technology/ai/articles/nvidia-drive-integration-boost-serve-140000954.html",
@@ -1608,104 +2017,6 @@
       "summary_ja": null,
       "tags": [
         "semiconductor"
-      ]
-    },
-    {
-      "ticker": "ADI",
-      "title": "ACN Stock Rises 25.6% in Three Months: Here's What You Should Know",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/acn-stock-rises-25-6-133500986.html",
-      "publisher": "Zacks",
-      "time": 1796132100,
-      "title_ja": null,
-      "summary_ja": null,
-      "tags": [
-        "semiconductor"
-      ]
-    },
-    {
-      "ticker": "MPWR",
-      "title": "5 Stocks to Buy Now, According to Wall Street Experts",
-      "link": "https://www.kiplinger.com/investing/wall-street-experts-top-stocks-to-buy-now",
-      "publisher": "Kiplinger",
-      "time": 1796131800,
-      "title_ja": null,
-      "summary_ja": null,
-      "tags": [
-        "semiconductor"
-      ]
-    },
-    {
-      "ticker": "COHR",
-      "title": "MRVL Surges 60.2% in a Year: Should You Buy, Sell or Hold the Stock?",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/mrvl-surges-60-2-buy-132900044.html",
-      "publisher": "Zacks",
-      "time": 1796131740,
-      "title_ja": null,
-      "summary_ja": null,
-      "tags": [
-        "semiconductor",
-        "ai"
-      ]
-    },
-    {
-      "ticker": "DDOG",
-      "title": "Investors Heavily Search Datadog, Inc. (DDOG): Here is What You Need to Know",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/investors-heavily-search-datadog-inc-130005505.html",
-      "publisher": "Zacks",
-      "time": 1796130005,
-      "title_ja": null,
-      "summary_ja": null,
-      "tags": [
-        "ai"
-      ]
-    },
-    {
-      "ticker": "NET",
-      "title": "Investors Heavily Search Cloudflare, Inc. (NET): Here is What You Need to Know",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/investors-heavily-search-cloudflare-inc-130003635.html",
-      "publisher": "Zacks",
-      "time": 1796130003,
-      "title_ja": null,
-      "summary_ja": null,
-      "tags": [
-        "ai"
-      ]
-    },
-    {
-      "ticker": "NET",
-      "title": "Cloudflare Surges 21% in 3 Months: Should You Hold or Fold the Stock?",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/cloudflare-surges-21-3-months-124500456.html",
-      "publisher": "Zacks",
-      "time": 1796129100,
-      "title_ja": null,
-      "summary_ja": null,
-      "tags": [
-        "ai"
-      ]
-    },
-    {
-      "ticker": "COHR",
-      "title": "Here's How Much a $1000 Investment in Coherent Made 10 Years Ago Would Be Worth Today",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/heres-much-1000-investment-coherent-123003640.html",
-      "publisher": "Zacks",
-      "time": 1796128203,
-      "title_ja": null,
-      "summary_ja": null,
-      "tags": [
-        "semiconductor",
-        "ai"
-      ]
-    },
-    {
-      "ticker": "DDOG",
-      "title": "Nebius Expands Enterprise AI Cloud Access, Secures Multiyear GPU Capacity Deal Through Partners",
-      "link": "https://stocktwits.com/news-articles/markets/equity/nebius-expands-enterprise-ai-cloud-access-secures-multiyear-gpu-capacity-deal-through-partners/cNP69xtR9o1",
-      "publisher": "Stocktwits",
-      "time": 1796127613,
-      "title_ja": null,
-      "summary_ja": null,
-      "tags": [
-        "ai"
       ]
     },
     {
@@ -1734,19 +2045,6 @@
       ]
     },
     {
-      "ticker": "ALAB",
-      "title": "Astera Labs Is the Real Winner in Amazon’s Plan to Sell Trainium Systems to Outsiders",
-      "link": "https://www.tikr.com/blog/astera-labs-is-the-real-winner-in-amazons-plan-to-sell-trainium-systems-to-outsiders?ref=yahoofinance&tlnk=yf-261201-38qgxv2w",
-      "publisher": "TIKR",
-      "time": 1796105403,
-      "title_ja": null,
-      "summary_ja": null,
-      "tags": [
-        "semiconductor",
-        "ai"
-      ]
-    },
-    {
       "ticker": "TER",
       "title": "Teradyne Sees Record Backlog as AI Demand Fuels Growth Into 2027",
       "link": "https://www.marketbeat.com/instant-alerts/event-teradyne-sees-record-backlog-as-ai-demand-fuels-growth-into-2027-2026-11-30/?utm_source=yahoofinance&utm_medium=yahoofinance",
@@ -1760,146 +2058,11 @@
       ]
     },
     {
-      "ticker": "MCHP",
-      "title": "Why Is Microchip Technology (MCHP) Spinning Off DCS And Raising Guidance?",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/why-microchip-technology-mchp-spinning-231607879.html",
-      "publisher": "Simply Wall St.",
-      "time": 1796080567,
-      "title_ja": null,
-      "summary_ja": null,
-      "tags": [
-        "semiconductor"
-      ]
-    },
-    {
-      "ticker": "ALAB",
-      "title": "Cheniere, Astera, Rocket, Atlassian Could Be Next to Join S&P 500",
-      "link": "https://www.barrons.com/articles/cheniere-astera-rocket-atlassian-stocks-1921c0bd?siteid=yhoof2&yptr=yahoo",
-      "publisher": "Barrons.com",
-      "time": 1796077140,
-      "title_ja": null,
-      "summary_ja": null,
-      "tags": [
-        "semiconductor",
-        "ai"
-      ]
-    },
-    {
-      "ticker": "COHR",
-      "title": "Anthropic, Sandisk, Tesla, Bloom Energy, Palo Alto, and More Stocks That Explain Today’s Market",
-      "link": "https://www.barrons.com/articles/stock-movers-25c333ef?siteid=yhoof2&yptr=yahoo",
-      "publisher": "Barrons.com",
-      "time": 1796075580,
-      "title_ja": null,
-      "summary_ja": null,
-      "tags": [
-        "semiconductor",
-        "ai"
-      ]
-    },
-    {
-      "ticker": "MCHP",
-      "title": "Microchip Plans To Spin Off Data Center Solutions Business",
-      "link": "https://www.investors.com/news/technology/microchip-stock-mchp-data-center-solutions-spin-off-plans/?src=A00220&yptr=yahoo",
-      "publisher": "Investor's Business Daily",
-      "time": 1796074358,
-      "title_ja": null,
-      "summary_ja": null,
-      "tags": [
-        "semiconductor"
-      ]
-    },
-    {
       "ticker": "KLAC",
       "title": "KLA (KLAC) Raises Chip Equipment Market Outlook as Advanced Packaging Revenue Surges",
       "link": "https://finance.yahoo.com/markets/stocks/articles/kla-klac-raises-chip-equipment-204621235.html",
       "publisher": "Insider Monkey",
       "time": 1796071581,
-      "title_ja": null,
-      "summary_ja": null,
-      "tags": [
-        "semiconductor"
-      ]
-    },
-    {
-      "ticker": "ALAB",
-      "title": "5 Stocks to Watch in December: AI Bargains and a Defensive Play for 2027",
-      "link": "https://www.marketbeat.com/articles/5-stocks-to-watch-in-december-ai-bargains-and-a-defensive-play-for-2027/?utm_source=yahoofinance&utm_medium=yahoofinance",
-      "publisher": "MarketBeat",
-      "time": 1796064900,
-      "title_ja": null,
-      "summary_ja": null,
-      "tags": [
-        "semiconductor",
-        "ai"
-      ]
-    },
-    {
-      "ticker": "AVAV",
-      "title": "Red Cat Soars 18% as Beaten-Down Drone Stocks Rebound; Unusual Machines Rises 5%, AeroVironment Climbs 4%",
-      "link": "https://247wallst.com/investing/2026/11/30/red-cat-soars-18-as-beaten-down-drone-stocks-rebound-unusual-machines-rises-5-aerovironment-climbs-4/",
-      "publisher": "24/7 Wall St.",
-      "time": 1796064693,
-      "title_ja": null,
-      "summary_ja": null,
-      "tags": [
-        "physical_ai"
-      ]
-    },
-    {
-      "ticker": "KLAC",
-      "title": "Is KLA (KLAC) Priced About Right For Its Earnings?",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/kla-klac-priced-earnings-180742789.html",
-      "publisher": "Simply Wall St.",
-      "time": 1796062062,
-      "title_ja": null,
-      "summary_ja": null,
-      "tags": [
-        "semiconductor"
-      ]
-    },
-    {
-      "ticker": "ADI",
-      "title": "Your Phone, Car and Thermostat All Run on These Chips: $90,000 Across These 3 Chipmakers Pays $1,580 a Year",
-      "link": "https://247wallst.com/investing/2026/11/30/your-phone-car-and-thermostat-all-run-on-these-chips-90000-across-these-3-chipmakers-pays-1580-a-year/",
-      "publisher": "24/7 Wall St.",
-      "time": 1796058983,
-      "title_ja": null,
-      "summary_ja": null,
-      "tags": [
-        "semiconductor"
-      ]
-    },
-    {
-      "ticker": "ADI",
-      "title": "Microchip Technology Lifts Sales Outlook, Eyes IPO for Data Center Unit",
-      "link": "https://www.marketbeat.com/instant-alerts/event-microchip-technology-lifts-sales-outlook-eyes-ipo-for-data-center-unit-2026-11-30/?utm_source=yahoofinance&utm_medium=yahoofinance",
-      "publisher": "MarketBeat",
-      "time": 1796058757,
-      "title_ja": null,
-      "summary_ja": null,
-      "tags": [
-        "semiconductor"
-      ]
-    },
-    {
-      "ticker": "MCHP",
-      "title": "Microchip stock gains on plans to spin off data center unit",
-      "link": "https://finance.yahoo.com/markets/stocks/article/microchip-stock-gains-on-plans-to-spin-off-data-center-unit-162011852.html",
-      "publisher": "Yahoo Finance",
-      "time": 1796055611,
-      "title_ja": null,
-      "summary_ja": null,
-      "tags": [
-        "semiconductor"
-      ]
-    },
-    {
-      "ticker": "MPWR",
-      "title": "Why Should MPWR Stock Holders Watch One Number?",
-      "link": "https://www.trefis.com/stock/mpwr/articles/629720/why-should-mpwr-stock-holders-watch-one-number/2026-11-30",
-      "publisher": "Trefis",
-      "time": 1796047275,
       "title_ja": null,
       "summary_ja": null,
       "tags": [
@@ -1956,42 +2119,6 @@
       ]
     },
     {
-      "ticker": "SYM",
-      "title": "Symbotic CEO Sees ‘Path To Unlocking’ $5 Billion-Plus Order Beyond $7 Billion Walmart Expansion",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/symbotic-ceo-sees-path-unlocking-190000381.html",
-      "publisher": "Benzinga",
-      "time": 1795978800,
-      "title_ja": null,
-      "summary_ja": null,
-      "tags": [
-        "physical_ai"
-      ]
-    },
-    {
-      "ticker": "DDOG",
-      "title": "Datadog And 2 Other AI Stocks To Own",
-      "link": "https://finance.yahoo.com/technology/ai/articles/datadog-2-other-ai-stocks-041035650.html",
-      "publisher": "Simply Wall St.",
-      "time": 1795925435,
-      "title_ja": null,
-      "summary_ja": null,
-      "tags": [
-        "ai"
-      ]
-    },
-    {
-      "ticker": "SYM",
-      "title": "3 U.S. Automation Stocks Riding The Shift From Labor To Capital",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/3-u-automation-stocks-riding-211005079.html",
-      "publisher": "Simply Wall St.",
-      "time": 1795900205,
-      "title_ja": null,
-      "summary_ja": null,
-      "tags": [
-        "physical_ai"
-      ]
-    },
-    {
       "ticker": "PATH",
       "title": "UiPath (PATH) Stock May Offer A Bargain On Cash Flow",
       "link": "https://finance.yahoo.com/markets/stocks/articles/uipath-path-stock-may-offer-180835097.html",
@@ -2018,18 +2145,6 @@
       ]
     },
     {
-      "ticker": "AVAV",
-      "title": "Caught Out By AeroVironment's 66% Fall? Here's What Bears Saw",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/caught-aerovironments-66-fall-heres-120822638.html",
-      "publisher": "Simply Wall St.",
-      "time": 1795867702,
-      "title_ja": null,
-      "summary_ja": null,
-      "tags": [
-        "physical_ai"
-      ]
-    },
-    {
       "ticker": "OUST",
       "title": "Ouster (OUST) Stock Looks Fully Valued Despite Its 381% Run",
       "link": "https://finance.yahoo.com/markets/stocks/articles/ouster-oust-stock-looks-fully-001211406.html",
@@ -2038,58 +2153,6 @@
       "title_ja": null,
       "summary_ja": null,
       "tags": [
-        "physical_ai"
-      ]
-    },
-    {
-      "ticker": "NXPI",
-      "title": "Is ADI Stock Still Worth Owning After Its Quarter?",
-      "link": "https://www.trefis.com/stock/adi/articles/629370/is-adi-stock-still-worth-owning-after-its-quarter/2026-11-27",
-      "publisher": "Trefis",
-      "time": 1795800300,
-      "title_ja": null,
-      "summary_ja": null,
-      "tags": [
-        "semiconductor",
-        "physical_ai"
-      ]
-    },
-    {
-      "ticker": "PATH",
-      "title": "C3.ai vs. UiPath: Which Technology Stock Is a Better Buy for 2027?",
-      "link": "https://www.fool.com/coverage/better-buy/2026/11/27/c3ai-vs-uipath-which-technology-stock-is-a-better-buy-for-2027/",
-      "publisher": "Motley Fool",
-      "time": 1795798646,
-      "title_ja": null,
-      "summary_ja": null,
-      "tags": [
-        "ai",
-        "physical_ai"
-      ]
-    },
-    {
-      "ticker": "PTC",
-      "title": "Invesco S&P 500 Equal Weight (RSP) Buys $2.7 Million More Moderna on Nov. 25",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/invesco-p-500-equal-weight-110341275.html",
-      "publisher": "GuruFocus.com",
-      "time": 1795777421,
-      "title_ja": null,
-      "summary_ja": null,
-      "tags": [
-        "physical_ai",
-        "ai"
-      ]
-    },
-    {
-      "ticker": "NXPI",
-      "title": "ETFs Are Net Sellers of NXP Semiconductors (NXPI) on Nov. 25",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/etfs-net-sellers-nxp-semiconductors-110204408.html",
-      "publisher": "GuruFocus.com",
-      "time": 1795777324,
-      "title_ja": null,
-      "summary_ja": null,
-      "tags": [
-        "semiconductor",
         "physical_ai"
       ]
     },
@@ -2143,43 +2206,6 @@
       ]
     },
     {
-      "ticker": "SERV",
-      "title": "5 Best Small Cap AI Stocks to Buy for 2027",
-      "link": "https://finance.yahoo.com/technology/ai/articles/5-best-small-cap-ai-144008304.html",
-      "publisher": "Insider Monkey",
-      "time": 1795704008,
-      "title_ja": null,
-      "summary_ja": null,
-      "tags": [
-        "physical_ai"
-      ]
-    },
-    {
-      "ticker": "MPWR",
-      "title": "Can Capacity Expansion help Vicor Meet Rising AI Power Demand?",
-      "link": "https://finance.yahoo.com/technology/ai/articles/capacity-expansion-help-vicor-meet-121300058.html",
-      "publisher": "Zacks",
-      "time": 1795695180,
-      "title_ja": null,
-      "summary_ja": null,
-      "tags": [
-        "semiconductor"
-      ]
-    },
-    {
-      "ticker": "PTC",
-      "title": "Invesco S&P 500 Equal Weight (RSP) Sells Moderna and PTC on Nov. 24",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/invesco-p-500-equal-weight-110438813.html",
-      "publisher": "GuruFocus.com",
-      "time": 1795691078,
-      "title_ja": null,
-      "summary_ja": null,
-      "tags": [
-        "physical_ai",
-        "ai"
-      ]
-    },
-    {
       "ticker": "AUR",
       "title": "Capital Group Growth ETF (CGGR) Adds Rubrik and Rocket on Nov. 24",
       "link": "https://finance.yahoo.com/markets/stocks/articles/capital-group-growth-etf-cggr-110414114.html",
@@ -2216,19 +2242,6 @@
       ]
     },
     {
-      "ticker": "PTC",
-      "title": "What Invesco S&P 500 Equal Weight ETF (RSP) Sold: Moderna Leads on Nov. 23",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/invesco-p-500-equal-weight-110443601.html",
-      "publisher": "GuruFocus.com",
-      "time": 1795604683,
-      "title_ja": null,
-      "summary_ja": null,
-      "tags": [
-        "physical_ai",
-        "ai"
-      ]
-    },
-    {
       "ticker": "OUST",
       "title": "Novanta Shares Just Jumped And We’re Buying This Robotics Play",
       "link": "https://247wallst.com/videos/novanta-shares-just-jumped-and-were-buying-this-robotics-play/",
@@ -2238,19 +2251,6 @@
       "summary_ja": null,
       "tags": [
         "physical_ai"
-      ]
-    },
-    {
-      "ticker": "PTC",
-      "title": "PTC Inc. (PTC) Rebounded as AI Threats Faded: Is the Software Stock Back on Track?",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/ptc-inc-ptc-rebounded-ai-165347138.html",
-      "publisher": "Insider Monkey",
-      "time": 1795539227,
-      "title_ja": null,
-      "summary_ja": null,
-      "tags": [
-        "physical_ai",
-        "ai"
       ]
     },
     {
