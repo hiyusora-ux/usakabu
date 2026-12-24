@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T19:27:07.460732+00:00",
+  "updated_at": "2026-12-24T23:59:34.146202+00:00",
   "stocks": [
     {
       "ticker": "MU",
@@ -161,7 +161,7 @@
       "recommendation": "strong_buy",
       "num_analysts": 20.0,
       "mom_3m": -0.2289478771655885,
-      "mom_6m": -0.19508297049786527,
+      "mom_6m": -0.1950829136994987,
       "name": "TSMC",
       "tags": [
         "semiconductor"
@@ -226,8 +226,8 @@
       "roe": 0.65636003,
       "forward_pe": 20.987112,
       "trailing_pe": 33.454594,
-      "target_mean": 1970.8236,
-      "upside": 0.4657976279934253,
+      "target_mean": 1968.9257,
+      "upside": 0.4643860672032214,
       "recommendation": "strong_buy",
       "num_analysts": 16.0,
       "mom_3m": -0.23997617488824385,
@@ -272,7 +272,7 @@
         "semiconductor",
         "ai"
       ],
-      "score": 60.2,
+      "score": 60.5,
       "subscores": {
         "revenue_growth": 96.0,
         "earnings_growth": 94.0,
@@ -281,7 +281,7 @@
         "roe": 67.0,
         "mom_3m": 24.0,
         "mom_6m": 54.0,
-        "upside": 63.0,
+        "upside": 65.0,
         "forward_pe": 93.0
       },
       "rank": 8
@@ -550,7 +550,7 @@
       "recommendation": "strong_buy",
       "num_analysts": 30.0,
       "mom_3m": -0.4297208036790334,
-      "mom_6m": -0.553217311631186,
+      "mom_6m": -0.5532173456538545,
       "name": "Lam Research",
       "tags": [
         "semiconductor"
@@ -625,7 +625,7 @@
       "tags": [
         "semiconductor"
       ],
-      "score": 52.3,
+      "score": 52.1,
       "subscores": {
         "revenue_growth": 54.0,
         "earnings_growth": 100.0,
@@ -634,7 +634,7 @@
         "roe": 35.0,
         "mom_3m": 54.0,
         "mom_6m": 33.0,
-        "upside": 28.0,
+        "upside": 26.0,
         "forward_pe": 63.0
       },
       "rank": 18
@@ -898,17 +898,17 @@
       "roe": 0.19033001,
       "forward_pe": 9.731236,
       "trailing_pe": 13.963458,
-      "target_mean": 244.93388,
-      "upside": 0.5633744996656935,
+      "target_mean": 240.59302,
+      "upside": 0.5356674718318193,
       "recommendation": "buy",
-      "num_analysts": 54.0,
+      "num_analysts": 53.0,
       "mom_3m": -0.30870353428539343,
       "mom_6m": 0.04792167045707041,
       "name": "Salesforce",
       "tags": [
         "ai"
       ],
-      "score": 47.1,
+      "score": 46.9,
       "subscores": {
         "revenue_growth": 15.0,
         "earnings_growth": 28.0,
@@ -917,7 +917,7 @@
         "roe": 48.0,
         "mom_3m": 26.0,
         "mom_6m": 76.0,
-        "upside": 65.0,
+        "upside": 63.0,
         "forward_pe": 87.0
       },
       "rank": 26
@@ -1038,8 +1038,8 @@
       "roe": 0.17932,
       "forward_pe": 35.12968,
       "trailing_pe": 52.99637,
-      "target_mean": 487.85187,
-      "upside": 0.11310548361497519,
+      "target_mean": 488.62375,
+      "upside": 0.11486664087095266,
       "recommendation": "buy",
       "num_analysts": 32.0,
       "mom_3m": 0.056631041612544175,
@@ -1109,8 +1109,8 @@
       "roe": 0.16459,
       "forward_pe": 14.667194,
       "trailing_pe": 26.347616,
-      "target_mean": 407.065,
-      "upside": 0.24897208894555267,
+      "target_mean": 410.1894,
+      "upside": 0.25855849012153564,
       "recommendation": "buy",
       "num_analysts": 16.0,
       "mom_3m": -0.12356463896737058,
@@ -1119,7 +1119,7 @@
       "tags": [
         "physical_ai"
       ],
-      "score": 43.9,
+      "score": 44.1,
       "subscores": {
         "revenue_growth": 28.0,
         "earnings_growth": 53.0,
@@ -1128,7 +1128,7 @@
         "roe": 43.0,
         "mom_3m": 57.0,
         "mom_6m": 91.0,
-        "upside": 26.0,
+        "upside": 28.0,
         "forward_pe": 67.0
       },
       "rank": 32
@@ -1149,7 +1149,7 @@
       "recommendation": "hold",
       "num_analysts": 29.0,
       "mom_3m": -0.11576999125939946,
-      "mom_6m": -0.18654129289630195,
+      "mom_6m": -0.18654135414202466,
       "name": "Qualcomm",
       "tags": [
         "semiconductor"
@@ -1354,10 +1354,10 @@
       "roe": 0.11846,
       "forward_pe": 16.768694,
       "trailing_pe": 57.74101,
-      "target_mean": 147.17174,
-      "upside": 0.8336872175781398,
+      "target_mean": 147.78311,
+      "upside": 0.8413045859275983,
       "recommendation": "strong_buy",
-      "num_analysts": 46.0,
+      "num_analysts": 45.0,
       "mom_3m": -0.38942560669794113,
       "mom_6m": -0.10344051445575153,
       "name": "ServiceNow",
