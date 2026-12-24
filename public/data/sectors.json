@@ -1,40 +1,40 @@
 {
-  "updated_at": "2026-12-24T00:02:45.483841+00:00",
+  "updated_at": "2026-12-24T19:27:12.173369+00:00",
   "sectors": [
     {
       "theme": "ai",
       "label": "AI（ソフト/プラットフォーム）",
       "count": 25,
-      "avg_mom_3m": -0.1722711838438358,
-      "avg_mom_6m": -0.020083396019503836,
+      "avg_mom_3m": -0.14663686929834496,
+      "avg_mom_6m": -0.0053048062126769225,
       "avg_revenue_growth": 0.6684,
-      "avg_score": 51.388000000000005,
-      "breadth": 0.24,
-      "strength": 34.2,
+      "avg_score": 51.696000000000005,
+      "breadth": 0.28,
+      "strength": 36.9,
       "rank": 1
     },
     {
       "theme": "physical_ai",
       "label": "フィジカルAI（ロボ/自律）",
       "count": 16,
-      "avg_mom_3m": -0.151011345507107,
-      "avg_mom_6m": -0.13740347994810745,
+      "avg_mom_3m": -0.14039045150129806,
+      "avg_mom_6m": -0.13401878027395295,
       "avg_revenue_growth": 0.5705625,
-      "avg_score": 43.2875,
+      "avg_score": 43.475,
       "breadth": 0.25,
-      "strength": 32.6,
+      "strength": 33.1,
       "rank": 2
     },
     {
       "theme": "semiconductor",
       "label": "半導体",
       "count": 23,
-      "avg_mom_3m": -0.20464939071156904,
-      "avg_mom_6m": -0.27756398206702754,
+      "avg_mom_3m": -0.21510595601204122,
+      "avg_mom_6m": -0.3014335361387591,
       "avg_revenue_growth": 0.7835652173913042,
-      "avg_score": 55.11739130434783,
+      "avg_score": 54.70869565217391,
       "breadth": 0.17391304347826086,
-      "strength": 25.2,
+      "strength": 24.4,
       "rank": 3
     }
   ]
